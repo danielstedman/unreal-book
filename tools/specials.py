@@ -489,6 +489,51 @@ CHARTS = [
     dict(id='chart-sweet-caroline', title='Sweet Caroline', artist='Neil Diamond', key='B major', abckey='B', feel='Mid-tempo singalong, 4/4', bpm=126, status='learn', sections=[
         ('Intro', 'F#7|F#7|F#7|F#7'), ('Verse', 'B|B|E|E|B|B|F#|F#'), ('Pre-chorus', 'B|B|G#m|G#m|F#|F#|E|F#'),
         ('Chorus', 'B|E|E|F#|B|E|E|F#|E D#m|C#m')]),
+    # ---- Christmas standards, read from Danny's own printed book (his photos, December 2026).
+    # Chord names and bar structure only, in the keys of that book, so the chart matches the page on his music stand.
+    dict(id='chart-have-yourself-a-merry-little-christmas', title='Have Yourself a Merry Little Christmas', artist='Hugh Martin and Ralph Blane, 1943',
+         cat='Christmas', key='C major', page=52, abckey='C', feel='Slowly, 4/4', bpm=76, sections=[
+        ('Verse 1', 'C Am7|Dm7 Dm7 Dm7 G/B|C/E Am7|G7|C Am|Dm/F|E7/G# A7/G|D7/F# G7/F'),
+        ('Verse 2', 'C Am7|Dm7 Dm7 Dm7 G/B|C/E Am7|G7|C Am|Dm/F E/B|Am|C7/G'),
+        ('Bridge', 'F Fm|C/E Cdim/Eb|Dm7 Dm7 Dm7 G+/D#|Em|Am6/F# B7|Em G+/D#|G/D G/D G/D D7/F#|G'),
+        ('Last verse', 'C Am7|Dm7 Dm7 Dm7 G/B|C/E Am7|G7|C Am|Dm E7/G#|Am|C7|F/A Am/C|Dm7 G7|C|C')]),
+    dict(id='chart-ill-be-home-for-christmas', title="I'll Be Home for Christmas", artist='Kim Gannon and Walter Kent, 1943',
+         cat='Christmas', key='C major', page=70, abckey='C', feel='Moderately, in 2', bpm=120, sections=[
+        ('Intro', 'D7|Dm7 G7|F#dim7 B7|Dm7 G7'),
+        ('First half', 'C|Ebdim7|G7/D|G7/D|C/E|A7/E|Dm|Dm|F|G|C G/B|Am7|D7|D7|Dm7|G G+'),
+        ('Second half', 'C|Ebdim7|G7/D|G7/D|C/E|A7/E|Dm|Dm|F|Fm|C|A7/E|D7|Dm7 G7|C C Bb Ab|C')]),
+    dict(id='chart-christmas-time-is-here', title='Christmas Time Is Here', artist='Vince Guaraldi and Lee Mendelson, 1966',
+         cat='Christmas', key='F major', page=25, note='Verse only so far: the bridge is on the next page of the book, which was not in the photos.', abckey='F',
+         feel='Slow jazz waltz, 3/4', bpm=84, M='3/4', sections=[
+        ('Intro', 'Fmaj9|C13b9|Fmaj9|C13b9'),
+        ('Verse (play twice)', 'Fmaj9|Eb13#11|Fmaj9|Eb13#11|Bm7b5 Bm7b5 Bbm|Am7 Am7 Abm|Gm7 Gm7 Bb|Fmaj9')]),
+    dict(id='chart-white-christmas', title='White Christmas', artist='Irving Berlin, 1942',
+         cat='Christmas', key='C major', page=142, abckey='C', feel='Slowly, 4/4', bpm=80, sections=[
+        ('Intro', 'Cmaj7|Cmaj7|C|G7'),
+        ('First half', 'C|Dm/A C/G C/G C/G|Dm7|G13|F|G|C/E|C/E C/E Dm7/F G/B|C Cmaj7|C7|F|Bb7|C/G|Dm/A C/G D7/F# D7/F#|Dm7/F|G7/F'),
+        ('Second half', 'C|Dm/A C/G C/G C/G|Dm7|G13|F|G|C/E|C/E C/E Dm7/F G/B|C Cmaj7|C7|F|Fm|C C#dim7|Dm7 G7|C|Dm7 Dm7 Dm7 G'),
+        ('Ending (second time)', 'C|G7|Cadd9|Cadd9')]),
+    dict(id='chart-winter-wonderland', title='Winter Wonderland', artist='Felix Bernard and Dick Smith, 1934',
+         cat='Christmas', key='F major', page=148, abckey='F', feel='Moderate swing, 4/4', bpm=116, sections=[
+        ('Verse (twice)', 'F|F|C|C|C|C|G C7|F'),
+        ('Bridge', 'A E7|A|A E7|A G/B|C G7|C|D G7/F|C7'),
+        ('Last verse', 'F|F|C|C|C|Am7|G C7|F'),
+        ('Ending (after the repeat)', 'F D7|G C7|F D7|G C7|F')]),
+    dict(id='chart-the-christmas-song', title='The Christmas Song (Chestnuts Roasting on an Open Fire)', artist='Mel Tormé and Robert Wells, 1946',
+         cat='Christmas', key='C major', page=22, abckey='C', feel='Slowly, 4/4', bpm=72, sections=[
+        ('Verse 1', 'C/E C/E F G7|C/G|C/E C7|F Fm6/D|C/E Fm|C/G F#m7|E E Fm7 Bb7/F|Ebmaj7 G7/D'),
+        ('Verse 2', 'C/E G7|C C Gm7/F C7/E|F E|Am/E Fm|C/E Bb7/Ab|C/G F#m7|Em7 A7 Dm7 G7/F|C/E'),
+        ('Bridge', 'Gm7 C7/E|Gm7 C7/E|Gm7 C7/E|Fmaj7|Fm7 Bb7/D|Ebmaj7|Am7/G Ab7/Gb|Dm7/F G'),
+        ('Last verse', 'C/E C/E F G7|C/G|C/E C7/G|F Fm6/D|C/E Fm|C/G C/G F#m7 F7|Em7 Am Dm G7/F|C Cadd9')]),
+    dict(id='chart-all-i-want-for-christmas-is-you', title='All I Want for Christmas Is You', artist='Mariah Carey and Walter Afanasieff, 1994',
+         cat='Christmas', key='G major', page=6, abckey='G', feel='Free intro, then moderate shuffle, 4/4', bpm=150, sections=[
+        ('Intro (freely)', 'G|C/G D'),
+        ('Slow verse (freely)', 'G|G/B|C|Cm/Eb|G/D G/D G/D B7/F#|Em Em Em Cm6/Eb|G/D E7|Am7/C D7'),
+        ('Vamp (in tempo)', 'G/B|Em/B|C|D'),
+        ('Verse', 'G|G|G|G|C|C|Cm6/Eb|Cm6/Eb|G|G|G|G|C|C|Cm6/Eb|Cm6/Eb'),
+        ('Refrain', 'G|G B|Em|Em Cm6/Eb|G/D|E7|Am7|D7|D7|D7'),
+        ('Tag (repeat)', 'G|Em|Am9|D|G|Em|Am9|D'),
+        ('Last bar', 'G')]),
 ]
 for c in CHARTS:
     c['sections'] = [dict(name=n, bars=bars(b)) for n, b in c['sections']]

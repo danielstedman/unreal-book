@@ -59,9 +59,32 @@
     return { songs: songs, arr: arr, charts: charts };
   }
 
+  /* ---------------------------------------------------------------- keep the screen on while a song is open */
+  var Awake = {
+    lock: null, want: false,
+    on: function () {
+      this.want = true;
+      if (this.lock || !navigator.wakeLock || !navigator.wakeLock.request) return;
+      var self = this;
+      try {
+        navigator.wakeLock.request('screen').then(function (l) {
+          self.lock = l;
+          l.addEventListener('release', function () { self.lock = null; });
+          if (!self.want) l.release();
+        }, function () {});
+      } catch (e) {}
+    },
+    off: function () {
+      this.want = false;
+      if (this.lock) { try { this.lock.release(); } catch (e) {} this.lock = null; }
+    }
+  };
+  document.addEventListener('visibilitychange', function () { if (!document.hidden && Awake.want) Awake.on(); });
+
   /* ---------------------------------------------------------------- routing */
   function route() {
     Player.dispose();
+    Awake.off();
     var h = window.location.hash.replace(/^#\/?/, '');
     var parts = h.split('/');
     if (parts[0] === 'library') renderLibrary();
@@ -409,7 +432,7 @@
         return '<div class="bar' + (u.length > 2 ? ' tight' : '') + '">' + u.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>';
       }).join('') + '</div>';
     });
-    h += '<p class="disc">Chord chart: check against your own sheet music. Chords only — no melody. ' + REQUEST_NOTE + '.</p></section>';
+    h += '<p class="disc">Chord chart: check against your own sheet music. Chords only — no melody. ' + esc(s.rq || REQUEST_NOTE) + '.</p></section>';
     return h;
   }
   function renderSong(s) {
@@ -456,12 +479,13 @@
       var a = s.levels[Player.level];
       var bits = [];
       if (lv.length === 1 || s.kind === 'chart') bits.push(LEVEL_NAME[Player.level]);
-      if (a.key) bits.push('Key of ' + a.key.replace(/m$/, ' minor').replace('b', '♭').replace('#', '♯'));
+      if (a.key) bits.push('Key of ' + (/^[A-G][b#]?m?$/.test(a.key) ? a.key.replace(/m$/, ' minor').replace('b', '♭').replace('#', '♯') : a.key));
       if (a.bars) bits.push(a.bars + ' bars');
       if (a.note) bits.push(a.note);
       document.getElementById('info').textContent = bits.join(' · ');
     }
     info();
+    Awake.on();
     Player.render();
     window.addEventListener('resize', Player.onResize);
     window.scrollTo(0, 0);

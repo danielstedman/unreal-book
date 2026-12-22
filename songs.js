@@ -1112,6 +1112,1262 @@ window.SONGBOOK = {
    "status": "play"
   },
   {
+   "id": "chart-have-yourself-a-merry-little-christmas",
+   "title": "Have Yourself a Merry Little Christmas",
+   "composer": "Hugh Martin and Ralph Blane, 1943",
+   "cat": "Christmas",
+   "kind": "chart",
+   "badges": [
+    "Chord chart"
+   ],
+   "note": "",
+   "rq": "Chords from your own book, page 52, in the same key",
+   "featured": false,
+   "levels": {
+    "easy": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=76\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:C\n[V:1] \"C\"[EGc]4 \"Am7\"[GAc]4 | \"Dm7\"[FAc]6 \"G/B\"[DGB]2 | \"C/E\"[EGc]4 \"Am7\"[GAc]4 | \"G7\"[FGB]8 |\n[V:2] C,,4 A,,4 | D,,6 B,,,2 | E,,4 A,,4 | G,,8 |\n[V:1] \"C\"[EGc]4 \"Am\"[EAc]4 | \"Dm/F\"[DFA]8 | \"E7/G#\"[DE^G]4 \"A7/G\"[^CE=G]4 | \"D7/F#\"[^FAc]4 \"G7/F\"[=FGB]4 |\n[V:2] C,,4 A,,4 | F,,8 | ^G,,4 =G,,4 | ^F,,4 =F,,4 |\n[V:1] \"C\"[EGc]4 \"Am7\"[GAc]4 | \"Dm7\"[FAc]6 \"G/B\"[DGB]2 | \"C/E\"[EGc]4 \"Am7\"[GAc]4 | \"G7\"[FGB]8 |\n[V:2] C,,4 A,,4 | D,,6 B,,,2 | E,,4 A,,4 | G,,8 |\n[V:1] \"C\"[EGc]4 \"Am\"[EAc]4 | \"Dm/F\"[DFA]4 \"E/B\"[E^GB]4 | \"Am\"[EAc]8 | \"C7/G\"[EG_B]8 |\n[V:2] C,,4 A,,4 | F,,4 B,,,4 | A,,8 | G,,8 |\n[V:1] \"F\"[FAc]4 \"Fm\"[F_Ac]4 | \"C/E\"[EGc]4 \"Cdim/Eb\"[_E_Gc]4 | \"Dm7\"[FAc]6 \"G+/D#\"[^DGB]2 | \"Em\"[EGB]8 |\n[V:2] F,,4 F,,4 | E,,4 _E,,4 | D,,6 ^D,,2 | E,,8 |\n[V:1] \"Am6/F#\"[^FAc]4 \"B7\"[^DFA]4 | \"Em\"[EGB]4 \"G+/D#\"[^DGB]4 | \"G/D\"[DGB]6 \"D7/F#\"[^FAc]2 | \"G\"[DGB]8 |\n[V:2] ^F,,4 B,,,4 | E,,4 ^D,,4 | D,,6 ^F,,2 | G,,8 |\n[V:1] \"C\"[EGc]4 \"Am7\"[GAc]4 | \"Dm7\"[FAc]6 \"G/B\"[DGB]2 | \"C/E\"[EGc]4 \"Am7\"[GAc]4 | \"G7\"[FGB]8 |\n[V:2] C,,4 A,,4 | D,,6 B,,,2 | E,,4 A,,4 | G,,8 |\n[V:1] \"C\"[EGc]4 \"Am\"[EAc]4 | \"Dm\"[DFA]4 \"E7/G#\"[DE^G]4 | \"Am\"[EAc]8 | \"C7\"[EG_B]8 |\n[V:2] C,,4 A,,4 | D,,4 ^G,,4 | A,,8 | C,,8 |\n[V:1] \"F/A\"[FAc]4 \"Am/C\"[EAc]4 | \"Dm7\"[FAc]4 \"G7\"[FGB]4 | \"C\"[EGc]8 | \"C\"[EGc]8 |]\n[V:2] A,,4 C,,4 | D,,4 G,,4 | C,,8 | C,,8 |]",
+     "key": "C major",
+     "bars": 36,
+     "bpm": 76
+    },
+    "inter": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=76\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:C\n[V:1] \"C\"[EGc]4 \"Am7\"[GAc]4 | \"Dm7\"[FAc]4 [FAc]2 \"G/B\"[DGB]2 | \"C/E\"[EGc]4 \"Am7\"[GAc]4 | \"G7\"[FGB]4 [FGB]4 |\n[V:2] [C,,G,,E,]4 [A,,G,]4 | [D,,C,F,]6 [B,,,D,,G,,]2 | [E,,G,,C,]4 [A,,G,]4 | [G,,F,]8 |\n[V:1] \"C\"[EGc]4 \"Am\"[EAc]4 | \"Dm/F\"[DFA]4 [DFA]4 | \"E7/G#\"[DE^G]4 \"A7/G\"[^CE=G]4 | \"D7/F#\"[^FAc]4 \"G7/F\"[=FGB]4 |\n[V:2] [C,,G,,E,]4 [A,,E,]4 | [F,,A,,D,]8 | [^G,,B,,D,]4 [=G,,A,,^C,]4 | [^F,,A,,C,]4 [=F,,G,,B,,]4 |\n[V:1] \"C\"[EGc]4 \"Am7\"[GAc]4 | \"Dm7\"[FAc]4 [FAc]2 \"G/B\"[DGB]2 | \"C/E\"[EGc]4 \"Am7\"[GAc]4 | \"G7\"[FGB]4 [FGB]4 |\n[V:2] [C,,G,,E,]4 [A,,G,]4 | [D,,C,F,]6 [B,,,D,,G,,]2 | [E,,G,,C,]4 [A,,G,]4 | [G,,F,]8 |\n[V:1] \"C\"[EGc]4 \"Am\"[EAc]4 | \"Dm/F\"[DFA]4 \"E/B\"[E^GB]4 | \"Am\"[EAc]4 [EAc]4 | \"C7/G\"[EG_B]4 [EGB]4 |\n[V:2] [C,,G,,E,]4 [A,,E,]4 | [F,,A,,D,]4 [B,,,E,,^G,,]4 | [A,,E,]8 | [G,,_B,,C,]8 |\n[V:1] \"F\"[FAc]4 \"Fm\"[F_Ac]4 | \"C/E\"[EGc]4 \"Cdim/Eb\"[_E_Gc]4 | \"Dm7\"[FAc]4 [FAc]2 \"G+/D#\"[^DGB]2 | \"Em\"[EGB]4 [EGB]4 |\n[V:2] [F,,C,]4 [F,,C,_A,]4 | [E,,G,,C,]4 [_E,,_G,,C,]4 | [D,,C,F,]6 [^D,,G,,B,,]2 | [E,,B,,G,]8 |\n[V:1] \"Am6/F#\"[^FAc]4 \"B7\"[^DFA]4 | \"Em\"[EGB]4 \"G+/D#\"[^DGB]4 | \"G/D\"[DGB]4 [DGB]2 \"D7/F#\"[^FAc]2 | \"G\"[DGB]4 [DGB]4 |\n[V:2] [^F,,A,,C,]4 [B,,,A,,^D,]4 | [E,,B,,G,]4 [^D,,G,,B,,]4 | [D,,G,,B,,]6 [^F,,A,,C,]2 | [G,,D,]8 |\n[V:1] \"C\"[EGc]4 \"Am7\"[GAc]4 | \"Dm7\"[FAc]4 [FAc]2 \"G/B\"[DGB]2 | \"C/E\"[EGc]4 \"Am7\"[GAc]4 | \"G7\"[FGB]4 [FGB]4 |\n[V:2] [C,,G,,E,]4 [A,,G,]4 | [D,,C,F,]6 [B,,,D,,G,,]2 | [E,,G,,C,]4 [A,,G,]4 | [G,,F,]8 |\n[V:1] \"C\"[EGc]4 \"Am\"[EAc]4 | \"Dm\"[DFA]4 \"E7/G#\"[DE^G]4 | \"Am\"[EAc]4 [EAc]4 | \"C7\"[EG_B]4 [EGB]4 |\n[V:2] [C,,G,,E,]4 [A,,E,]4 | [D,,A,,F,]4 [^G,,B,,D,]4 | [A,,E,]8 | [C,,_B,,E,]8 |\n[V:1] \"F/A\"[FAc]4 \"Am/C\"[EAc]4 | \"Dm7\"[FAc]4 \"G7\"[FGB]4 | \"C\"[EGc]4 [EGc]4 | \"C\"[EGc]4 [EGc]4 |]\n[V:2] [A,,C,F,]4 [C,,E,,A,,]4 | [D,,C,F,]4 [G,,F,]4 | [C,,G,,E,]8 | [C,,G,,E,]8 |]",
+     "key": "C major",
+     "bars": 36,
+     "bpm": 76
+    },
+    "adv": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=76\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:C\n[V:1] \"C\"[EGc]2 [EGc][EGc] \"Am7\"[GAc]2 [GAc][FAc] | \"Dm7\"[FAc]2 [FAc][FAc] [FAc]2 \"G/B\"[DGB][EGc] | \"C/E\"[EGc]2 [EGc][EGc] \"Am7\"[GAc]2 [GAc][FGB] | \"G7\"[FGB]2 [FGB][FGB] [FGB]2 [FGB][EGc] |\n[V:2] [C,,G,,E,]4 [A,,,A,,G,]4 | [D,,C,F,]4 [D,,C,F,]2 [B,,,D,,G,,B,,]2 | [E,,,E,,G,,C,E,]4 [A,,,A,,G,]4 | [G,,,G,,F,]4 [G,,,G,,F,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] \"Am\"[EAc]2 [EAc][DFA] | \"Dm/F\"[DFA]2 [DFA][DFA] [DFA]2 [DFA][DE^G] | \"E7/G#\"[DE^G]2 [DEG][DEG] \"A7/G\"[^CE=G]2 [CEG][^FAc] | \"D7/F#\"[^FAc]2 [FAc][FAc] \"G7/F\"[=FGB]2 [FGB][EGc] |\n[V:2] [C,,G,,E,]4 [A,,,A,,E,G,]4 | [F,,,F,,A,,D,F,]4 [F,,,F,,A,,D,F,]4 | [^G,,,^G,,B,,D,E,]4 [=G,,,=G,,A,,^C,E,]4 | [^F,,,^F,,A,,C,D,]4 [=F,,,=F,,G,,B,,D,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] \"Am7\"[GAc]2 [GAc][FAc] | \"Dm7\"[FAc]2 [FAc][FAc] [FAc]2 \"G/B\"[DGB][EGc] | \"C/E\"[EGc]2 [EGc][EGc] \"Am7\"[GAc]2 [GAc][FGB] | \"G7\"[FGB]2 [FGB][FGB] [FGB]2 [FGB][EGc] |\n[V:2] [C,,G,,E,]4 [A,,,A,,G,]4 | [D,,C,F,]4 [D,,C,F,]2 [B,,,D,,G,,B,,]2 | [E,,,E,,G,,C,E,]4 [A,,,A,,G,]4 | [G,,,G,,F,]4 [G,,,G,,F,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] \"Am\"[EAc]2 [EAc][DFA] | \"Dm/F\"[DFA]2 [DFA][DFA] \"E/B\"[E^GB]2 [EGB][EAc] | \"Am\"[EAc]2 [EAc][EAc] [EAc]2 [EAc][EG_B] | \"C7/G\"[EG_B]2 [EGB][EGB] [EGB]2 [EGB][FAc] |\n[V:2] [C,,G,,E,]4 [A,,,A,,E,G,]4 | [F,,,F,,A,,D,F,]4 [B,,,E,,^G,,B,,]4 | [A,,,A,,E,G,]4 [A,,,A,,E,G,]4 | [G,,,G,,_B,,C,E,]4 [G,,,G,,B,,C,E,]4 |\n[V:1] \"F\"[FAc]2 [FAc][FAc] \"Fm\"[F_Ac]2 [FAc][EGc] | \"C/E\"[EGc]2 [EGc][EGc] \"Cdim/Eb\"[_E_Gc]2 [EGc][FAc] | \"Dm7\"[FAc]2 [FAc][FAc] [FAc]2 \"G+/D#\"[^DGB][EGB] | \"Em\"[EGB]2 [EGB][EGB] [EGB]2 [EGB][^FAc] |\n[V:2] [F,,,F,,C,]4 [F,,,F,,C,_E,_A,]4 | [E,,,E,,G,,C,E,]4 [_E,,_G,,C,_E,]4 | [D,,C,F,]4 [D,,C,F,]2 [^D,,G,,B,,^D,]2 | [E,,,E,,B,,D,G,]4 [E,,,E,,B,,D,G,]4 |\n[V:1] \"Am6/F#\"[^FAc]2 [FAc][FAc] \"B7\"[^DFA]2 [DFA][EGB] | \"Em\"[EGB]2 [EGB][EGB] \"G+/D#\"[^DGB]2 [DGB][=DGB] | \"G/D\"[DGB]2 [DGB][DGB] [DGB]2 \"D7/F#\"[^FAc][DGB] | \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][EGc] |\n[V:2] [^F,,,^F,,A,,C,E,]4 [B,,,A,,^D,^F,]4 | [E,,,E,,B,,D,G,]4 [^D,,G,,B,,^D,]4 | [D,,G,,B,,D,]4 [D,,G,,B,,D,]2 [^F,,,^F,,A,,C,D,]2 | [G,,,G,,D,]4 [G,,,G,,D,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] \"Am7\"[GAc]2 [GAc][FAc] | \"Dm7\"[FAc]2 [FAc][FAc] [FAc]2 \"G/B\"[DGB][EGc] | \"C/E\"[EGc]2 [EGc][EGc] \"Am7\"[GAc]2 [GAc][FGB] | \"G7\"[FGB]2 [FGB][FGB] [FGB]2 [FGB][EGc] |\n[V:2] [C,,G,,E,]4 [A,,,A,,G,]4 | [D,,C,F,]4 [D,,C,F,]2 [B,,,D,,G,,B,,]2 | [E,,,E,,G,,C,E,]4 [A,,,A,,G,]4 | [G,,,G,,F,]4 [G,,,G,,F,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] \"Am\"[EAc]2 [EAc][DFA] | \"Dm\"[DFA]2 [DFA][DFA] \"E7/G#\"[DE^G]2 [DEG][EAc] | \"Am\"[EAc]2 [EAc][EAc] [EAc]2 [EAc][EG_B] | \"C7\"[EG_B]2 [EGB][EGB] [EGB]2 [EGB][FAc] |\n[V:2] [C,,G,,E,]4 [A,,,A,,E,G,]4 | [D,,A,,C,F,]4 [^G,,,^G,,B,,D,E,]4 | [A,,,A,,E,G,]4 [A,,,A,,E,G,]4 | [C,,_B,,E,G,]4 [C,,B,,E,G,]4 |\n[V:1] \"F/A\"[FAc]2 [FAc][FAc] \"Am/C\"[EAc]2 [EAc][FAc] | \"Dm7\"[FAc]2 [FAc][FAc] \"G7\"[FGB]2 [FGB][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] |]\n[V:2] [A,,,A,,C,F,]4 [C,,E,,A,,C,]4 | [D,,C,F,]4 [G,,,G,,F,]4 | [C,,G,,E,]4 [C,,G,,E,]4 | [C,,G,,E,]4 [C,,G,,E,]4 |]",
+     "key": "C major",
+     "bars": 36,
+     "bpm": 76
+    }
+   },
+   "status": "",
+   "chart": {
+    "key": "C major",
+    "feel": "Slowly, 4/4, about 76 BPM",
+    "sections": [
+     {
+      "name": "Verse 1",
+      "bars": [
+       [
+        "C",
+        "Am7"
+       ],
+       [
+        "Dm7",
+        "Dm7",
+        "Dm7",
+        "G/B"
+       ],
+       [
+        "C/E",
+        "Am7"
+       ],
+       [
+        "G7"
+       ],
+       [
+        "C",
+        "Am"
+       ],
+       [
+        "Dm/F"
+       ],
+       [
+        "E7/G#",
+        "A7/G"
+       ],
+       [
+        "D7/F#",
+        "G7/F"
+       ]
+      ]
+     },
+     {
+      "name": "Verse 2",
+      "bars": [
+       [
+        "C",
+        "Am7"
+       ],
+       [
+        "Dm7",
+        "Dm7",
+        "Dm7",
+        "G/B"
+       ],
+       [
+        "C/E",
+        "Am7"
+       ],
+       [
+        "G7"
+       ],
+       [
+        "C",
+        "Am"
+       ],
+       [
+        "Dm/F",
+        "E/B"
+       ],
+       [
+        "Am"
+       ],
+       [
+        "C7/G"
+       ]
+      ]
+     },
+     {
+      "name": "Bridge",
+      "bars": [
+       [
+        "F",
+        "Fm"
+       ],
+       [
+        "C/E",
+        "Cdim/Eb"
+       ],
+       [
+        "Dm7",
+        "Dm7",
+        "Dm7",
+        "G+/D#"
+       ],
+       [
+        "Em"
+       ],
+       [
+        "Am6/F#",
+        "B7"
+       ],
+       [
+        "Em",
+        "G+/D#"
+       ],
+       [
+        "G/D",
+        "G/D",
+        "G/D",
+        "D7/F#"
+       ],
+       [
+        "G"
+       ]
+      ]
+     },
+     {
+      "name": "Last verse",
+      "bars": [
+       [
+        "C",
+        "Am7"
+       ],
+       [
+        "Dm7",
+        "Dm7",
+        "Dm7",
+        "G/B"
+       ],
+       [
+        "C/E",
+        "Am7"
+       ],
+       [
+        "G7"
+       ],
+       [
+        "C",
+        "Am"
+       ],
+       [
+        "Dm",
+        "E7/G#"
+       ],
+       [
+        "Am"
+       ],
+       [
+        "C7"
+       ],
+       [
+        "F/A",
+        "Am/C"
+       ],
+       [
+        "Dm7",
+        "G7"
+       ],
+       [
+        "C"
+       ],
+       [
+        "C"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "chart-ill-be-home-for-christmas",
+   "title": "I'll Be Home for Christmas",
+   "composer": "Kim Gannon and Walter Kent, 1943",
+   "cat": "Christmas",
+   "kind": "chart",
+   "badges": [
+    "Chord chart"
+   ],
+   "note": "",
+   "rq": "Chords from your own book, page 70, in the same key",
+   "featured": false,
+   "levels": {
+    "easy": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=120\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:C\n[V:1] \"D7\"[^FAc]8 | \"Dm7\"[FAc]4 \"G7\"[FGB]4 | \"F#dim7\"[_E^FA]4 \"B7\"[^DFA]4 | \"Dm7\"[FAc]4 \"G7\"[FGB]4 |\n[V:2] D,,8 | D,,4 G,,4 | ^F,,4 B,,,4 | D,,4 G,,4 |\n[V:1] \"C\"[EGc]8 | \"Ebdim7\"[_G__B__d]8 | \"G7/D\"[FGB]8 | \"G7/D\"[FGB]8 |\n[V:2] C,,8 | _E,,8 | D,,8 | D,,8 |\n[V:1] \"C/E\"[EGc]8 | \"A7/E\"[^CEG]8 | \"Dm\"[DFA]8 | \"Dm\"[DFA]8 |\n[V:2] E,,8 | E,,8 | D,,8 | D,,8 |\n[V:1] \"F\"[FAc]8 | \"G\"[DGB]8 | \"C\"[EGc]4 \"G/B\"[DGB]4 | \"Am7\"[GAc]8 |\n[V:2] F,,8 | G,,8 | C,,4 B,,,4 | A,,8 |\n[V:1] \"D7\"[^FAc]8 | \"D7\"[^FAc]8 | \"Dm7\"[FAc]8 | \"G\"[DGB]4 \"G+\"[^DGB]4 |\n[V:2] D,,8 | D,,8 | D,,8 | G,,4 G,,4 |\n[V:1] \"C\"[EGc]8 | \"Ebdim7\"[_G__B__d]8 | \"G7/D\"[FGB]8 | \"G7/D\"[FGB]8 |\n[V:2] C,,8 | _E,,8 | D,,8 | D,,8 |\n[V:1] \"C/E\"[EGc]8 | \"A7/E\"[^CEG]8 | \"Dm\"[DFA]8 | \"Dm\"[DFA]8 |\n[V:2] E,,8 | E,,8 | D,,8 | D,,8 |\n[V:1] \"F\"[FAc]8 | \"Fm\"[F_Ac]8 | \"C\"[EGc]8 | \"A7/E\"[^CEG]8 |\n[V:2] F,,8 | F,,8 | C,,8 | E,,8 |\n[V:1] \"D7\"[^FAc]8 | \"Dm7\"[FAc]4 \"G7\"[FGB]4 | \"C\"[EGc]4 \"Bb\"[DF_B]2 \"Ab\"[_E_Ac]2 | \"C\"[EGc]8 |]\n[V:2] D,,8 | D,,4 G,,4 | C,,4 _B,,,2 _A,,2 | C,,8 |]",
+     "key": "C major",
+     "bars": 36,
+     "bpm": 120
+    },
+    "inter": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=120\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:C\n[V:1] \"D7\"[^FAc]4 [FAc]4 | \"Dm7\"[FAc]4 \"G7\"[FGB]4 | \"F#dim7\"[_E^FA]4 \"B7\"[^DFA]4 | \"Dm7\"[FAc]4 \"G7\"[FGB]4 |\n[V:2] [D,,C,^F,]8 | [D,,C,F,]4 [G,,F,]4 | [^F,,A,,C,_E,]4 [B,,,A,,^D,]4 | [D,,C,F,]4 [G,,F,]4 |\n[V:1] \"C\"[EGc]4 [EGc]4 | \"Ebdim7\"[_G__B__d]4 [GBd]4 | \"G7/D\"[FGB]4 [FGB]4 | \"G7/D\"[FGB]4 [FGB]4 |\n[V:2] [C,,G,,E,]8 | [_E,,_G,,__B,,__D,]8 | [D,,F,,G,,]8 | [D,,F,,G,,]8 |\n[V:1] \"C/E\"[EGc]4 [EGc]4 | \"A7/E\"[^CEG]4 [CEG]4 | \"Dm\"[DFA]4 [DFA]4 | \"Dm\"[DFA]4 [DFA]4 |\n[V:2] [E,,G,,C,]8 | [E,,G,,A,,]8 | [D,,A,,F,]8 | [D,,A,,F,]8 |\n[V:1] \"F\"[FAc]4 [FAc]4 | \"G\"[DGB]4 [DGB]4 | \"C\"[EGc]4 \"G/B\"[DGB]4 | \"Am7\"[GAc]4 [GAc]4 |\n[V:2] [F,,C,]8 | [G,,D,]8 | [C,,G,,E,]4 [B,,,D,,G,,]4 | [A,,G,]8 |\n[V:1] \"D7\"[^FAc]4 [FAc]4 | \"D7\"[^FAc]4 [FAc]4 | \"Dm7\"[FAc]4 [FAc]4 | \"G\"[DGB]4 \"G+\"[^DGB]4 |\n[V:2] [D,,C,^F,]8 | [D,,C,^F,]8 | [D,,C,F,]8 | [G,,D,]4 [G,,B,,^D,G,]4 |\n[V:1] \"C\"[EGc]4 [EGc]4 | \"Ebdim7\"[_G__B__d]4 [GBd]4 | \"G7/D\"[FGB]4 [FGB]4 | \"G7/D\"[FGB]4 [FGB]4 |\n[V:2] [C,,G,,E,]8 | [_E,,_G,,__B,,__D,]8 | [D,,F,,G,,]8 | [D,,F,,G,,]8 |\n[V:1] \"C/E\"[EGc]4 [EGc]4 | \"A7/E\"[^CEG]4 [CEG]4 | \"Dm\"[DFA]4 [DFA]4 | \"Dm\"[DFA]4 [DFA]4 |\n[V:2] [E,,G,,C,]8 | [E,,G,,A,,]8 | [D,,A,,F,]8 | [D,,A,,F,]8 |\n[V:1] \"F\"[FAc]4 [FAc]4 | \"Fm\"[F_Ac]4 [FAc]4 | \"C\"[EGc]4 [EGc]4 | \"A7/E\"[^CEG]4 [CEG]4 |\n[V:2] [F,,C,]8 | [F,,C,_A,]8 | [C,,G,,E,]8 | [E,,G,,A,,]8 |\n[V:1] \"D7\"[^FAc]4 [FAc]4 | \"Dm7\"[FAc]4 \"G7\"[FGB]4 | \"C\"[EGc]4 \"Bb\"[DF_B]2 \"Ab\"[_E_Ac]2 | \"C\"[EGc]4 [EGc]4 |]\n[V:2] [D,,C,^F,]8 | [D,,C,F,]4 [G,,F,]4 | [C,,G,,E,]4 [_B,,,F,,D,]2 [_A,,_E,]2 | [C,,G,,E,]8 |]",
+     "key": "C major",
+     "bars": 36,
+     "bpm": 120
+    },
+    "adv": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=120\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:C\n[V:1] \"D7\"[^FAc]2 [FAc][FAc] [FAc]2 [FAc][=FAc] | \"Dm7\"[FAc]2 [FAc][FAc] \"G7\"[FGB]2 [FGB][_E^FA] | \"F#dim7\"[_E^FA]2 [EFA][EFA] \"B7\"[^DFA]2 [DFA][=FAc] | \"Dm7\"[FAc]2 [FAc][FAc] \"G7\"[FGB]2 [FGB][EGc] |\n[V:2] [D,,C,^F,]4 [D,,C,F,]4 | [D,,C,F,]4 [G,,,G,,F,]4 | [^F,,,^F,,A,,C,_E,]4 [B,,,A,,^D,^F,]4 | [D,,C,F,]4 [G,,,G,,F,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][_G__B__d] | \"Ebdim7\"[_G__B__d]2 [GBd][GBd] [GBd]2 [GBd][F=G=B] | \"G7/D\"[FGB]2 [FGB][FGB] [FGB]2 [FGB][FGB] | \"G7/D\"[FGB]2 [FGB][FGB] [FGB]2 [FGB][EGc] |\n[V:2] [C,,G,,E,]4 [C,,G,,E,]4 | [_E,,_G,,__B,,__D,]4 [E,,G,,B,,D,]4 | [D,,F,,G,,B,,]4 [D,,F,,G,,B,,]4 | [D,,F,,G,,B,,]4 [D,,F,,G,,B,,]4 |\n[V:1] \"C/E\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][^CEG] | \"A7/E\"[^CEG]2 [CEG][CEG] [CEG]2 [CEG][DFA] | \"Dm\"[DFA]2 [DFA][DFA] [DFA]2 [DFA][DFA] | \"Dm\"[DFA]2 [DFA][DFA] [DFA]2 [DFA][FAc] |\n[V:2] [E,,,E,,G,,C,E,]4 [E,,,E,,G,,C,E,]4 | [E,,,E,,G,,A,,^C,]4 [E,,,E,,G,,A,,C,]4 | [D,,A,,C,F,]4 [D,,A,,C,F,]4 | [D,,A,,C,F,]4 [D,,A,,C,F,]4 |\n[V:1] \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][DGB] | \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][EGc] | \"C\"[EGc]2 [EGc][EGc] \"G/B\"[DGB]2 [DGB][GAc] | \"Am7\"[GAc]2 [GAc][GAc] [GAc]2 [GAc][^FAc] |\n[V:2] [F,,,F,,C,]4 [F,,,F,,C,]4 | [G,,,G,,D,]4 [G,,,G,,D,]4 | [C,,G,,E,]4 [B,,,D,,G,,B,,]4 | [A,,,A,,G,]4 [A,,,A,,G,]4 |\n[V:1] \"D7\"[^FAc]2 [FAc][FAc] [FAc]2 [FAc][FAc] | \"D7\"[^FAc]2 [FAc][FAc] [FAc]2 [FAc][=FAc] | \"Dm7\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][DGB] | \"G\"[DGB]2 [DGB][DGB] \"G+\"[^DGB]2 [DGB][EGc] |\n[V:2] [D,,C,^F,]4 [D,,C,F,]4 | [D,,C,^F,]4 [D,,C,F,]4 | [D,,C,F,]4 [D,,C,F,]4 | [G,,,G,,D,]4 [G,,,G,,B,,^D,G,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][_G__B__d] | \"Ebdim7\"[_G__B__d]2 [GBd][GBd] [GBd]2 [GBd][F=G=B] | \"G7/D\"[FGB]2 [FGB][FGB] [FGB]2 [FGB][FGB] | \"G7/D\"[FGB]2 [FGB][FGB] [FGB]2 [FGB][EGc] |\n[V:2] [C,,G,,E,]4 [C,,G,,E,]4 | [_E,,_G,,__B,,__D,]4 [E,,G,,B,,D,]4 | [D,,F,,G,,B,,]4 [D,,F,,G,,B,,]4 | [D,,F,,G,,B,,]4 [D,,F,,G,,B,,]4 |\n[V:1] \"C/E\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][^CEG] | \"A7/E\"[^CEG]2 [CEG][CEG] [CEG]2 [CEG][DFA] | \"Dm\"[DFA]2 [DFA][DFA] [DFA]2 [DFA][DFA] | \"Dm\"[DFA]2 [DFA][DFA] [DFA]2 [DFA][FAc] |\n[V:2] [E,,,E,,G,,C,E,]4 [E,,,E,,G,,C,E,]4 | [E,,,E,,G,,A,,^C,]4 [E,,,E,,G,,A,,C,]4 | [D,,A,,C,F,]4 [D,,A,,C,F,]4 | [D,,A,,C,F,]4 [D,,A,,C,F,]4 |\n[V:1] \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][F_Ac] | \"Fm\"[F_Ac]2 [FAc][FAc] [FAc]2 [FAc][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][^CEG] | \"A7/E\"[^CEG]2 [CEG][CEG] [CEG]2 [CEG][^FAc] |\n[V:2] [F,,,F,,C,]4 [F,,,F,,C,]4 | [F,,,F,,C,_E,_A,]4 [F,,,F,,C,E,A,]4 | [C,,G,,E,]4 [C,,G,,E,]4 | [E,,,E,,G,,A,,^C,]4 [E,,,E,,G,,A,,C,]4 |\n[V:1] \"D7\"[^FAc]2 [FAc][FAc] [FAc]2 [FAc][=FAc] | \"Dm7\"[FAc]2 [FAc][FAc] \"G7\"[FGB]2 [FGB][EGc] | \"C\"[EGc]2 [EGc][EGc] \"Bb\"[DF_B]2 \"Ab\"[_E_Ac][=EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] |]\n[V:2] [D,,C,^F,]4 [D,,C,F,]4 | [D,,C,F,]4 [G,,,G,,F,]4 | [C,,G,,E,]4 [_B,,,F,,D,G,]2 [_A,,,_A,,_E,]2 | [C,,G,,E,]4 [C,,G,,E,]4 |]",
+     "key": "C major",
+     "bars": 36,
+     "bpm": 120
+    }
+   },
+   "status": "",
+   "chart": {
+    "key": "C major",
+    "feel": "Moderately, in 2, about 120 BPM",
+    "sections": [
+     {
+      "name": "Intro",
+      "bars": [
+       [
+        "D7"
+       ],
+       [
+        "Dm7",
+        "G7"
+       ],
+       [
+        "F#dim7",
+        "B7"
+       ],
+       [
+        "Dm7",
+        "G7"
+       ]
+      ]
+     },
+     {
+      "name": "First half",
+      "bars": [
+       [
+        "C"
+       ],
+       [
+        "Ebdim7"
+       ],
+       [
+        "G7/D"
+       ],
+       [
+        "G7/D"
+       ],
+       [
+        "C/E"
+       ],
+       [
+        "A7/E"
+       ],
+       [
+        "Dm"
+       ],
+       [
+        "Dm"
+       ],
+       [
+        "F"
+       ],
+       [
+        "G"
+       ],
+       [
+        "C",
+        "G/B"
+       ],
+       [
+        "Am7"
+       ],
+       [
+        "D7"
+       ],
+       [
+        "D7"
+       ],
+       [
+        "Dm7"
+       ],
+       [
+        "G",
+        "G+"
+       ]
+      ]
+     },
+     {
+      "name": "Second half",
+      "bars": [
+       [
+        "C"
+       ],
+       [
+        "Ebdim7"
+       ],
+       [
+        "G7/D"
+       ],
+       [
+        "G7/D"
+       ],
+       [
+        "C/E"
+       ],
+       [
+        "A7/E"
+       ],
+       [
+        "Dm"
+       ],
+       [
+        "Dm"
+       ],
+       [
+        "F"
+       ],
+       [
+        "Fm"
+       ],
+       [
+        "C"
+       ],
+       [
+        "A7/E"
+       ],
+       [
+        "D7"
+       ],
+       [
+        "Dm7",
+        "G7"
+       ],
+       [
+        "C",
+        "C",
+        "Bb",
+        "Ab"
+       ],
+       [
+        "C"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "chart-christmas-time-is-here",
+   "title": "Christmas Time Is Here",
+   "composer": "Vince Guaraldi and Lee Mendelson, 1966",
+   "cat": "Christmas",
+   "kind": "chart",
+   "badges": [
+    "Chord chart"
+   ],
+   "note": "Verse only so far: the bridge is on the next page of the book, which was not in the photos.",
+   "rq": "Chords from your own book, page 25, in the same key",
+   "featured": false,
+   "levels": {
+    "easy": {
+     "abc": "X:1\nM:3/4\nL:1/8\nQ:1/4=84\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:F\n[V:1] \"Fmaj9\"[EFA]6 | \"C13b9\"[EGB]6 | \"Fmaj9\"[EFA]6 | \"C13b9\"[EGB]6 |\n[V:2] F,,6 | C,,6 | F,,6 | C,,6 |\n[V:1] \"Fmaj9\"[EFA]6 | \"Eb13#11\"[_D_EG]6 | \"Fmaj9\"[EFA]6 | \"Eb13#11\"[_D_EG]6 |\n[V:2] F,,6 | _E,,6 | F,,6 | _E,,6 |\n[V:1] \"Bm7b5\"[DFA]4 \"Bbm\"[_DFB]2 | \"Am7\"[GAc]4 \"Abm\"[_E_A_c]2 | \"Gm7\"[FGB]4 \"Bb\"[DFB]2 | \"Fmaj9\"[EFA]6 |]\n[V:2] =B,,,4 _B,,,2 | A,,4 _A,,2 | G,,4 B,,,2 | F,,6 |]",
+     "key": "F major",
+     "bars": 12,
+     "bpm": 84
+    },
+    "inter": {
+     "abc": "X:1\nM:3/4\nL:1/8\nQ:1/4=84\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:F\n[V:1] \"Fmaj9\"[EFA]2 [EFA]4 | \"C13b9\"[EGB]2 [EGB]4 | \"Fmaj9\"[EFA]2 [EFA]4 | \"C13b9\"[EGB]2 [EGB]4 |\n[V:2] [F,,E,]6 | [C,,B,,E,]6 | [F,,E,]6 | [C,,B,,E,]6 |\n[V:1] \"Fmaj9\"[EFA]2 [EFA]4 | \"Eb13#11\"[_D_EG]2 [DEG]4 | \"Fmaj9\"[EFA]2 [EFA]4 | \"Eb13#11\"[_D_EG]2 [DEG]4 |\n[V:2] [F,,E,]6 | [_E,,_D,G,]6 | [F,,E,]6 | [_E,,_D,G,]6 |\n[V:1] \"Bm7b5\"[DFA]2 [DFA]2 \"Bbm\"[_DFB]2 | \"Am7\"[GAc]2 [GAc]2 \"Abm\"[_E_A_c]2 | \"Gm7\"[FGB]2 [FGB]2 \"Bb\"[DFB]2 | \"Fmaj9\"[EFA]2 [EFA]4 |]\n[V:2] [=B,,,D,,F,,A,,]4 [_B,,,F,,_D,]2 | [A,,G,]4 [_A,,_E,]2 | [G,,F,]4 [B,,,F,,D,]2 | [F,,E,]6 |]",
+     "key": "F major",
+     "bars": 12,
+     "bpm": 84
+    },
+    "adv": {
+     "abc": "X:1\nM:3/4\nL:1/8\nQ:1/4=84\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:F\n[V:1] \"Fmaj9\"[EFA]2 [EFA][EFA] [EFA][EGB] | \"C13b9\"[EGB]2 [EGB][EGB] [EGB][EFA] | \"Fmaj9\"[EFA]2 [EFA][EFA] [EFA][EGB] | \"C13b9\"[EGB]2 [EGB][EGB] [EGB][EFA] |\n[V:2] [F,,,F,,E,]6 | [C,,B,,E,G,]6 | [F,,,F,,E,]6 | [C,,B,,E,G,]6 |\n[V:1] \"Fmaj9\"[EFA]2 [EFA][EFA] [EFA][_D_EG] | \"Eb13#11\"[_D_EG]2 [DEG][DEG] [DEG][=EFA] | \"Fmaj9\"[EFA]2 [EFA][EFA] [EFA][_D_EG] | \"Eb13#11\"[_D_EG]2 [DEG][DEG] [DEG][=DFA] |\n[V:2] [F,,,F,,E,]6 | [_E,,_D,G,]6 | [F,,,F,,E,]6 | [_E,,_D,G,]6 |\n[V:1] \"Bm7b5\"[DFA]2 [DFA][DFA] \"Bbm\"[_DFB][GAc] | \"Am7\"[GAc]2 [GAc][GAc] \"Abm\"[_E_A_c][FGB] | \"Gm7\"[FGB]2 [FGB][FGB] \"Bb\"[DFB][EFA] | \"Fmaj9\"[EFA]2 [EFA][EFA] [EFA][EFA] |]\n[V:2] [=B,,,D,,F,,A,,]4 [_B,,,F,,_A,,_D,]2 | [A,,,A,,G,]4 [_A,,,_A,,_E,_G,]2 | [G,,,G,,F,]4 [B,,,F,,D,G,]2 | [F,,,F,,E,]6 |]",
+     "key": "F major",
+     "bars": 12,
+     "bpm": 84
+    }
+   },
+   "status": "",
+   "chart": {
+    "key": "F major",
+    "feel": "Slow jazz waltz, 3/4, about 84 BPM",
+    "sections": [
+     {
+      "name": "Intro",
+      "bars": [
+       [
+        "Fmaj9"
+       ],
+       [
+        "C13b9"
+       ],
+       [
+        "Fmaj9"
+       ],
+       [
+        "C13b9"
+       ]
+      ]
+     },
+     {
+      "name": "Verse (play twice)",
+      "bars": [
+       [
+        "Fmaj9"
+       ],
+       [
+        "Eb13#11"
+       ],
+       [
+        "Fmaj9"
+       ],
+       [
+        "Eb13#11"
+       ],
+       [
+        "Bm7b5",
+        "Bm7b5",
+        "Bbm"
+       ],
+       [
+        "Am7",
+        "Am7",
+        "Abm"
+       ],
+       [
+        "Gm7",
+        "Gm7",
+        "Bb"
+       ],
+       [
+        "Fmaj9"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "chart-white-christmas",
+   "title": "White Christmas",
+   "composer": "Irving Berlin, 1942",
+   "cat": "Christmas",
+   "kind": "chart",
+   "badges": [
+    "Chord chart"
+   ],
+   "note": "",
+   "rq": "Chords from your own book, page 142, in the same key",
+   "featured": false,
+   "levels": {
+    "easy": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=80\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:C\n[V:1] \"Cmaj7\"[EGB]8 | \"Cmaj7\"[EGB]8 | \"C\"[EGc]8 | \"G7\"[FGB]8 |\n[V:2] C,,8 | C,,8 | C,,8 | G,,8 |\n[V:1] \"C\"[EGc]8 | \"Dm/A\"[DFA]2 \"C/G\"[EGc]6 | \"Dm7\"[FAc]8 | \"G13\"[FGB]8 |\n[V:2] C,,8 | A,,2 G,,6 | D,,8 | G,,8 |\n[V:1] \"F\"[FAc]8 | \"G\"[DGB]8 | \"C/E\"[EGc]8 | \"C/E\"[EGc]4 \"Dm7/F\"[FAc]2 \"G/B\"[DGB]2 |\n[V:2] F,,8 | G,,8 | E,,8 | E,,4 F,,2 B,,,2 |\n[V:1] \"C\"[EGc]4 \"Cmaj7\"[EGB]4 | \"C7\"[EG_B]8 | \"F\"[FAc]8 | \"Bb7\"[DF_A]8 |\n[V:2] C,,4 C,,4 | C,,8 | F,,8 | _B,,,8 |\n[V:1] \"C/G\"[EGc]8 | \"Dm/A\"[DFA]2 \"C/G\"[EGc]2 \"D7/F#\"[^FAc]4 | \"Dm7/F\"[FAc]8 | \"G7/F\"[FGB]8 |\n[V:2] G,,8 | A,,2 G,,2 ^F,,4 | F,,8 | F,,8 |\n[V:1] \"C\"[EGc]8 | \"Dm/A\"[DFA]2 \"C/G\"[EGc]6 | \"Dm7\"[FAc]8 | \"G13\"[FGB]8 |\n[V:2] C,,8 | A,,2 G,,6 | D,,8 | G,,8 |\n[V:1] \"F\"[FAc]8 | \"G\"[DGB]8 | \"C/E\"[EGc]8 | \"C/E\"[EGc]4 \"Dm7/F\"[FAc]2 \"G/B\"[DGB]2 |\n[V:2] F,,8 | G,,8 | E,,8 | E,,4 F,,2 B,,,2 |\n[V:1] \"C\"[EGc]4 \"Cmaj7\"[EGB]4 | \"C7\"[EG_B]8 | \"F\"[FAc]8 | \"Fm\"[F_Ac]8 |\n[V:2] C,,4 C,,4 | C,,8 | F,,8 | F,,8 |\n[V:1] \"C\"[EGc]4 \"C#dim7\"[EG_B]4 | \"Dm7\"[FAc]4 \"G7\"[FGB]4 | \"C\"[EGc]8 | \"Dm7\"[FAc]6 \"G\"[DGB]2 |\n[V:2] C,,4 ^C,,4 | D,,4 G,,4 | C,,8 | D,,6 G,,2 |\n[V:1] \"C\"[EGc]8 | \"G7\"[FGB]8 | \"Cadd9\"[DEG]8 | \"Cadd9\"[DEG]8 |]\n[V:2] C,,8 | G,,8 | C,,8 | C,,8 |]",
+     "key": "C major",
+     "bars": 40,
+     "bpm": 80
+    },
+    "inter": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=80\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:C\n[V:1] \"Cmaj7\"[EGB]4 [EGB]4 | \"Cmaj7\"[EGB]4 [EGB]4 | \"C\"[EGc]4 [EGc]4 | \"G7\"[FGB]4 [FGB]4 |\n[V:2] [C,,B,,E,]8 | [C,,B,,E,]8 | [C,,G,,E,]8 | [G,,F,]8 |\n[V:1] \"C\"[EGc]4 [EGc]4 | \"Dm/A\"[DFA]2 \"C/G\"[EGc]2 [EGc]4 | \"Dm7\"[FAc]4 [FAc]4 | \"G13\"[FGB]4 [FGB]4 |\n[V:2] [C,,G,,E,]8 | [A,,D,F,]2 [G,,C,E,]6 | [D,,C,F,]8 | [G,,F,]8 |\n[V:1] \"F\"[FAc]4 [FAc]4 | \"G\"[DGB]4 [DGB]4 | \"C/E\"[EGc]4 [EGc]4 | \"C/E\"[EGc]4 \"Dm7/F\"[FAc]2 \"G/B\"[DGB]2 |\n[V:2] [F,,C,]8 | [G,,D,]8 | [E,,G,,C,]8 | [E,,G,,C,]4 [F,,A,,C,]2 [B,,,D,,G,,]2 |\n[V:1] \"C\"[EGc]4 \"Cmaj7\"[EGB]4 | \"C7\"[EG_B]4 [EGB]4 | \"F\"[FAc]4 [FAc]4 | \"Bb7\"[DF_A]4 [DFA]4 |\n[V:2] [C,,G,,E,]4 [C,,B,,E,]4 | [C,,_B,,E,]8 | [F,,C,]8 | [_B,,,_A,,D,]8 |\n[V:1] \"C/G\"[EGc]4 [EGc]4 | \"Dm/A\"[DFA]2 \"C/G\"[EGc]2 \"D7/F#\"[^FAc]4 | \"Dm7/F\"[FAc]4 [FAc]4 | \"G7/F\"[FGB]4 [FGB]4 |\n[V:2] [G,,C,E,]8 | [A,,D,F,]2 [G,,C,E,]2 [^F,,A,,C,]4 | [F,,A,,C,]8 | [F,,G,,B,,]8 |\n[V:1] \"C\"[EGc]4 [EGc]4 | \"Dm/A\"[DFA]2 \"C/G\"[EGc]2 [EGc]4 | \"Dm7\"[FAc]4 [FAc]4 | \"G13\"[FGB]4 [FGB]4 |\n[V:2] [C,,G,,E,]8 | [A,,D,F,]2 [G,,C,E,]6 | [D,,C,F,]8 | [G,,F,]8 |\n[V:1] \"F\"[FAc]4 [FAc]4 | \"G\"[DGB]4 [DGB]4 | \"C/E\"[EGc]4 [EGc]4 | \"C/E\"[EGc]4 \"Dm7/F\"[FAc]2 \"G/B\"[DGB]2 |\n[V:2] [F,,C,]8 | [G,,D,]8 | [E,,G,,C,]8 | [E,,G,,C,]4 [F,,A,,C,]2 [B,,,D,,G,,]2 |\n[V:1] \"C\"[EGc]4 \"Cmaj7\"[EGB]4 | \"C7\"[EG_B]4 [EGB]4 | \"F\"[FAc]4 [FAc]4 | \"Fm\"[F_Ac]4 [FAc]4 |\n[V:2] [C,,G,,E,]4 [C,,B,,E,]4 | [C,,_B,,E,]8 | [F,,C,]8 | [F,,C,_A,]8 |\n[V:1] \"C\"[EGc]4 \"C#dim7\"[EG_B]4 | \"Dm7\"[FAc]4 \"G7\"[FGB]4 | \"C\"[EGc]4 [EGc]4 | \"Dm7\"[FAc]4 [FAc]2 \"G\"[DGB]2 |\n[V:2] [C,,G,,E,]4 [^C,,E,,G,,_B,,]4 | [D,,C,F,]4 [G,,F,]4 | [C,,G,,E,]8 | [D,,C,F,]6 [G,,D,]2 |\n[V:1] \"C\"[EGc]4 [EGc]4 | \"G7\"[FGB]4 [FGB]4 | \"Cadd9\"[DEG]4 [DEG]4 | \"Cadd9\"[DEG]4 [DEG]4 |]\n[V:2] [C,,G,,E,]8 | [G,,F,]8 | [C,,D,,E,,]8 | [C,,D,,E,,]8 |]",
+     "key": "C major",
+     "bars": 40,
+     "bpm": 80
+    },
+    "adv": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=80\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:C\n[V:1] \"Cmaj7\"[EGB]2 [EGB][EGB] [EGB]2 [EGB][EGB] | \"Cmaj7\"[EGB]2 [EGB][EGB] [EGB]2 [EGB][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][FGB] | \"G7\"[FGB]2 [FGB][FGB] [FGB]2 [FGB][EGc] |\n[V:2] [C,,B,,E,G,]4 [C,,B,,E,G,]4 | [C,,B,,E,G,]4 [C,,B,,E,G,]4 | [C,,G,,E,]4 [C,,G,,E,]4 | [G,,,G,,F,]4 [G,,,G,,F,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][DFA] | \"Dm/A\"[DFA]2 \"C/G\"[EGc][EGc] [EGc]2 [EGc][FAc] | \"Dm7\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][FGB] | \"G13\"[FGB]2 [FGB][FGB] [FGB]2 [FGB][FAc] |\n[V:2] [C,,G,,E,]4 [C,,G,,E,]4 | [A,,,A,,D,F,]2 [G,,,G,,C,E,G,]2 [G,,,G,,C,E,G,]4 | [D,,C,F,]4 [D,,C,F,]4 | [G,,,G,,F,]4 [G,,,G,,F,]4 |\n[V:1] \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][DGB] | \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][EGc] | \"C/E\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] | \"C/E\"[EGc]2 [EGc][EGc] \"Dm7/F\"[FAc]2 \"G/B\"[DGB][EGc] |\n[V:2] [F,,,F,,C,]4 [F,,,F,,C,]4 | [G,,,G,,D,]4 [G,,,G,,D,]4 | [E,,,E,,G,,C,E,]4 [E,,,E,,G,,C,E,]4 | [E,,,E,,G,,C,E,]4 [F,,,F,,A,,C,D,]2 [B,,,D,,G,,B,,]2 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] \"Cmaj7\"[EGB]2 [EGB][EG_B] | \"C7\"[EG_B]2 [EGB][EGB] [EGB]2 [EGB][FAc] | \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][DF_A] | \"Bb7\"[DF_A]2 [DFA][DFA] [DFA]2 [DFA][EGc] |\n[V:2] [C,,G,,E,]4 [C,,B,,E,G,]4 | [C,,_B,,E,G,]4 [C,,B,,E,G,]4 | [F,,,F,,C,]4 [F,,,F,,C,]4 | [_B,,,_A,,D,F,]4 [B,,,A,,D,F,]4 |\n[V:1] \"C/G\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][DFA] | \"Dm/A\"[DFA]2 \"C/G\"[EGc][EGc] \"D7/F#\"[^FAc]2 [FAc][=FAc] | \"Dm7/F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][FGB] | \"G7/F\"[FGB]2 [FGB][FGB] [FGB]2 [FGB][EGc] |\n[V:2] [G,,,G,,C,E,G,]4 [G,,,G,,C,E,G,]4 | [A,,,A,,D,F,]2 [G,,,G,,C,E,G,]2 [^F,,,^F,,A,,C,D,]4 | [F,,,F,,A,,C,D,]4 [F,,,F,,A,,C,D,]4 | [F,,,F,,G,,B,,D,]4 [F,,,F,,G,,B,,D,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][DFA] | \"Dm/A\"[DFA]2 \"C/G\"[EGc][EGc] [EGc]2 [EGc][FAc] | \"Dm7\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][FGB] | \"G13\"[FGB]2 [FGB][FGB] [FGB]2 [FGB][FAc] |\n[V:2] [C,,G,,E,]4 [C,,G,,E,]4 | [A,,,A,,D,F,]2 [G,,,G,,C,E,G,]2 [G,,,G,,C,E,G,]4 | [D,,C,F,]4 [D,,C,F,]4 | [G,,,G,,F,]4 [G,,,G,,F,]4 |\n[V:1] \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][DGB] | \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][EGc] | \"C/E\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] | \"C/E\"[EGc]2 [EGc][EGc] \"Dm7/F\"[FAc]2 \"G/B\"[DGB][EGc] |\n[V:2] [F,,,F,,C,]4 [F,,,F,,C,]4 | [G,,,G,,D,]4 [G,,,G,,D,]4 | [E,,,E,,G,,C,E,]4 [E,,,E,,G,,C,E,]4 | [E,,,E,,G,,C,E,]4 [F,,,F,,A,,C,D,]2 [B,,,D,,G,,B,,]2 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] \"Cmaj7\"[EGB]2 [EGB][EG_B] | \"C7\"[EG_B]2 [EGB][EGB] [EGB]2 [EGB][FAc] | \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][F_Ac] | \"Fm\"[F_Ac]2 [FAc][FAc] [FAc]2 [FAc][EGc] |\n[V:2] [C,,G,,E,]4 [C,,B,,E,G,]4 | [C,,_B,,E,G,]4 [C,,B,,E,G,]4 | [F,,,F,,C,]4 [F,,,F,,C,]4 | [F,,,F,,C,_E,_A,]4 [F,,,F,,C,E,A,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] \"C#dim7\"[EG_B]2 [EGB][FAc] | \"Dm7\"[FAc]2 [FAc][FAc] \"G7\"[FGB]2 [FGB][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][FAc] | \"Dm7\"[FAc]2 [FAc][FAc] [FAc]2 \"G\"[DGB][EGc] |\n[V:2] [C,,G,,E,]4 [^C,,E,,G,,_B,,]4 | [D,,C,F,]4 [G,,,G,,F,]4 | [C,,G,,E,]4 [C,,G,,E,]4 | [D,,C,F,]4 [D,,C,F,]2 [G,,,G,,D,]2 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][FGB] | \"G7\"[FGB]2 [FGB][FGB] [FGB]2 [FGB][DEG] | \"Cadd9\"[DEG]2 [DEG][DEG] [DEG]2 [DEG][DEG] | \"Cadd9\"[DEG]2 [DEG][DEG] [DEG]2 [DEG][DEG] |]\n[V:2] [C,,G,,E,]4 [C,,G,,E,]4 | [G,,,G,,F,]4 [G,,,G,,F,]4 | [C,,D,,E,,G,,]4 [C,,D,,E,,G,,]4 | [C,,D,,E,,G,,]4 [C,,D,,E,,G,,]4 |]",
+     "key": "C major",
+     "bars": 40,
+     "bpm": 80
+    }
+   },
+   "status": "",
+   "chart": {
+    "key": "C major",
+    "feel": "Slowly, 4/4, about 80 BPM",
+    "sections": [
+     {
+      "name": "Intro",
+      "bars": [
+       [
+        "Cmaj7"
+       ],
+       [
+        "Cmaj7"
+       ],
+       [
+        "C"
+       ],
+       [
+        "G7"
+       ]
+      ]
+     },
+     {
+      "name": "First half",
+      "bars": [
+       [
+        "C"
+       ],
+       [
+        "Dm/A",
+        "C/G",
+        "C/G",
+        "C/G"
+       ],
+       [
+        "Dm7"
+       ],
+       [
+        "G13"
+       ],
+       [
+        "F"
+       ],
+       [
+        "G"
+       ],
+       [
+        "C/E"
+       ],
+       [
+        "C/E",
+        "C/E",
+        "Dm7/F",
+        "G/B"
+       ],
+       [
+        "C",
+        "Cmaj7"
+       ],
+       [
+        "C7"
+       ],
+       [
+        "F"
+       ],
+       [
+        "Bb7"
+       ],
+       [
+        "C/G"
+       ],
+       [
+        "Dm/A",
+        "C/G",
+        "D7/F#",
+        "D7/F#"
+       ],
+       [
+        "Dm7/F"
+       ],
+       [
+        "G7/F"
+       ]
+      ]
+     },
+     {
+      "name": "Second half",
+      "bars": [
+       [
+        "C"
+       ],
+       [
+        "Dm/A",
+        "C/G",
+        "C/G",
+        "C/G"
+       ],
+       [
+        "Dm7"
+       ],
+       [
+        "G13"
+       ],
+       [
+        "F"
+       ],
+       [
+        "G"
+       ],
+       [
+        "C/E"
+       ],
+       [
+        "C/E",
+        "C/E",
+        "Dm7/F",
+        "G/B"
+       ],
+       [
+        "C",
+        "Cmaj7"
+       ],
+       [
+        "C7"
+       ],
+       [
+        "F"
+       ],
+       [
+        "Fm"
+       ],
+       [
+        "C",
+        "C#dim7"
+       ],
+       [
+        "Dm7",
+        "G7"
+       ],
+       [
+        "C"
+       ],
+       [
+        "Dm7",
+        "Dm7",
+        "Dm7",
+        "G"
+       ]
+      ]
+     },
+     {
+      "name": "Ending (second time)",
+      "bars": [
+       [
+        "C"
+       ],
+       [
+        "G7"
+       ],
+       [
+        "Cadd9"
+       ],
+       [
+        "Cadd9"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "chart-winter-wonderland",
+   "title": "Winter Wonderland",
+   "composer": "Felix Bernard and Dick Smith, 1934",
+   "cat": "Christmas",
+   "kind": "chart",
+   "badges": [
+    "Chord chart"
+   ],
+   "note": "",
+   "rq": "Chords from your own book, page 148, in the same key",
+   "featured": false,
+   "levels": {
+    "easy": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=116\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:F\n[V:1] \"F\"[FAc]8 | \"F\"[FAc]8 | \"C\"[EGc]8 | \"C\"[EGc]8 |\n[V:2] F,,8 | F,,8 | C,,8 | C,,8 |\n[V:1] \"C\"[EGc]8 | \"C\"[EGc]8 | \"G\"[DG=B]4 \"C7\"[EG_B]4 | \"F\"[FAc]8 |\n[V:2] C,,8 | C,,8 | G,,4 C,,4 | F,,8 |\n[V:1] \"A\"[^CEA]4 \"E7\"[DE^G]4 | \"A\"[^CEA]8 | \"A\"[^CEA]4 \"E7\"[DE^G]4 | \"A\"[^CEA]4 \"G/B\"[DG=B]4 |\n[V:2] A,,4 E,,4 | A,,8 | A,,4 E,,4 | A,,4 =B,,,4 |\n[V:1] \"C\"[EGc]4 \"G7\"[FG=B]4 | \"C\"[EGc]8 | \"D\"[D^FA]4 \"G7/F\"[=FG=B]4 | \"C7\"[EGB]8 |\n[V:2] C,,4 G,,4 | C,,8 | D,,4 F,,4 | C,,8 |\n[V:1] \"F\"[FAc]8 | \"F\"[FAc]8 | \"C\"[EGc]8 | \"C\"[EGc]8 |\n[V:2] F,,8 | F,,8 | C,,8 | C,,8 |\n[V:1] \"C\"[EGc]8 | \"Am7\"[GAc]8 | \"G\"[DG=B]4 \"C7\"[EG_B]4 | \"F\"[FAc]8 |\n[V:2] C,,8 | A,,8 | G,,4 C,,4 | F,,8 |\n[V:1] \"F\"[FAc]4 \"D7\"[^FAc]4 | \"G\"[DG=B]4 \"C7\"[EG_B]4 | \"F\"[FAc]4 \"D7\"[^FAc]4 | \"G\"[DG=B]4 \"C7\"[EG_B]4 |\n[V:2] F,,4 D,,4 | G,,4 C,,4 | F,,4 D,,4 | G,,4 C,,4 |\n[V:1] \"F\"[FAc]8 |]\n[V:2] F,,8 |]",
+     "key": "F major",
+     "bars": 29,
+     "bpm": 116
+    },
+    "inter": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=116\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:F\n[V:1] \"F\"[FAc]4 [FAc]4 | \"F\"[FAc]4 [FAc]4 | \"C\"[EGc]4 [EGc]4 | \"C\"[EGc]4 [EGc]4 |\n[V:2] [F,,C,]8 | [F,,C,]8 | [C,,G,,E,]8 | [C,,G,,E,]8 |\n[V:1] \"C\"[EGc]4 [EGc]4 | \"C\"[EGc]4 [EGc]4 | \"G\"[DG=B]4 \"C7\"[EG_B]4 | \"F\"[FAc]4 [FAc]4 |\n[V:2] [C,,G,,E,]8 | [C,,G,,E,]8 | [G,,D,]4 [C,,B,,E,]4 | [F,,C,]8 |\n[V:1] \"A\"[^CEA]4 \"E7\"[DE^G]4 | \"A\"[^CEA]4 [CEA]4 | \"A\"[^CEA]4 \"E7\"[DE^G]4 | \"A\"[^CEA]4 \"G/B\"[DG=B]4 |\n[V:2] [A,,E,]4 [E,,D,^G,]4 | [A,,E,]8 | [A,,E,]4 [E,,D,^G,]4 | [A,,E,]4 [=B,,,D,,G,,]4 |\n[V:1] \"C\"[EGc]4 \"G7\"[FG=B]4 | \"C\"[EGc]4 [EGc]4 | \"D\"[D^FA]4 \"G7/F\"[=FG=B]4 | \"C7\"[EGB]4 [EGB]4 |\n[V:2] [C,,G,,E,]4 [G,,F,]4 | [C,,G,,E,]8 | [D,,A,,^F,]4 [F,,G,,=B,,]4 | [C,,B,,E,]8 |\n[V:1] \"F\"[FAc]4 [FAc]4 | \"F\"[FAc]4 [FAc]4 | \"C\"[EGc]4 [EGc]4 | \"C\"[EGc]4 [EGc]4 |\n[V:2] [F,,C,]8 | [F,,C,]8 | [C,,G,,E,]8 | [C,,G,,E,]8 |\n[V:1] \"C\"[EGc]4 [EGc]4 | \"Am7\"[GAc]4 [GAc]4 | \"G\"[DG=B]4 \"C7\"[EG_B]4 | \"F\"[FAc]4 [FAc]4 |\n[V:2] [C,,G,,E,]8 | [A,,G,]8 | [G,,D,]4 [C,,B,,E,]4 | [F,,C,]8 |\n[V:1] \"F\"[FAc]4 \"D7\"[^FAc]4 | \"G\"[DG=B]4 \"C7\"[EG_B]4 | \"F\"[FAc]4 \"D7\"[^FAc]4 | \"G\"[DG=B]4 \"C7\"[EG_B]4 |\n[V:2] [F,,C,]4 [D,,C,^F,]4 | [G,,D,]4 [C,,B,,E,]4 | [F,,C,]4 [D,,C,^F,]4 | [G,,D,]4 [C,,B,,E,]4 |\n[V:1] \"F\"[FAc]4 [FAc]4 |]\n[V:2] [F,,C,]8 |]",
+     "key": "F major",
+     "bars": 29,
+     "bpm": 116
+    },
+    "adv": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=116\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:F\n[V:1] \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][FAc] | \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] |\n[V:2] [F,,,F,,C,]4 [F,,,F,,C,]4 | [F,,,F,,C,]4 [F,,,F,,C,]4 | [C,,G,,E,]4 [C,,G,,E,]4 | [C,,G,,E,]4 [C,,G,,E,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][DG=B] | \"G\"[DG=B]2 [DGB][DGB] \"C7\"[EG_B]2 [EGB][FAc] | \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][^CEA] |\n[V:2] [C,,G,,E,]4 [C,,G,,E,]4 | [C,,G,,E,]4 [C,,G,,E,]4 | [G,,,G,,D,]4 [C,,B,,E,G,]4 | [F,,,F,,C,]4 [F,,,F,,C,]4 |\n[V:1] \"A\"[^CEA]2 [CEA][CEA] \"E7\"[DE^G]2 [DEG][CEA] | \"A\"[^CEA]2 [CEA][CEA] [CEA]2 [CEA][CEA] | \"A\"[^CEA]2 [CEA][CEA] \"E7\"[DE^G]2 [DEG][CEA] | \"A\"[^CEA]2 [CEA][CEA] \"G/B\"[DG=B]2 [DGB][EGc] |\n[V:2] [A,,,A,,E,]4 [E,,,E,,D,^G,]4 | [A,,,A,,E,]4 [A,,,A,,E,]4 | [A,,,A,,E,]4 [E,,,E,,D,^G,]4 | [A,,,A,,E,]4 [=B,,,D,,G,,=B,,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] \"G7\"[FG=B]2 [FGB][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][D^FA] | \"D\"[D^FA]2 [DFA][DFA] \"G7/F\"[=FG=B]2 [FGB][EG_B] | \"C7\"[EGB]2 [EGB][EGB] [EGB]2 [EGB][FAc] |\n[V:2] [C,,G,,E,]4 [G,,,G,,F,]4 | [C,,G,,E,]4 [C,,G,,E,]4 | [D,,A,,^F,]4 [F,,,F,,G,,=B,,D,]4 | [C,,B,,E,G,]4 [C,,B,,E,G,]4 |\n[V:1] \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][FAc] | \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] |\n[V:2] [F,,,F,,C,]4 [F,,,F,,C,]4 | [F,,,F,,C,]4 [F,,,F,,C,]4 | [C,,G,,E,]4 [C,,G,,E,]4 | [C,,G,,E,]4 [C,,G,,E,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][GAc] | \"Am7\"[GAc]2 [GAc][GAc] [GAc]2 [GAc][DG=B] | \"G\"[DG=B]2 [DGB][DGB] \"C7\"[EG_B]2 [EGB][FAc] | \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][FAc] |\n[V:2] [C,,G,,E,]4 [C,,G,,E,]4 | [A,,,A,,G,]4 [A,,,A,,G,]4 | [G,,,G,,D,]4 [C,,B,,E,G,]4 | [F,,,F,,C,]4 [F,,,F,,C,]4 |\n[V:1] \"F\"[FAc]2 [FAc][FAc] \"D7\"[^FAc]2 [FAc][DG=B] | \"G\"[DG=B]2 [DGB][DGB] \"C7\"[EG_B]2 [EGB][FAc] | \"F\"[FAc]2 [FAc][FAc] \"D7\"[^FAc]2 [FAc][DG=B] | \"G\"[DG=B]2 [DGB][DGB] \"C7\"[EG_B]2 [EGB][FAc] |\n[V:2] [F,,,F,,C,]4 [D,,C,^F,]4 | [G,,,G,,D,]4 [C,,B,,E,G,]4 | [F,,,F,,C,]4 [D,,C,^F,]4 | [G,,,G,,D,]4 [C,,B,,E,G,]4 |\n[V:1] \"F\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][FAc] |]\n[V:2] [F,,,F,,C,]4 [F,,,F,,C,]4 |]",
+     "key": "F major",
+     "bars": 29,
+     "bpm": 116
+    }
+   },
+   "status": "",
+   "chart": {
+    "key": "F major",
+    "feel": "Moderate swing, 4/4, about 116 BPM",
+    "sections": [
+     {
+      "name": "Verse (twice)",
+      "bars": [
+       [
+        "F"
+       ],
+       [
+        "F"
+       ],
+       [
+        "C"
+       ],
+       [
+        "C"
+       ],
+       [
+        "C"
+       ],
+       [
+        "C"
+       ],
+       [
+        "G",
+        "C7"
+       ],
+       [
+        "F"
+       ]
+      ]
+     },
+     {
+      "name": "Bridge",
+      "bars": [
+       [
+        "A",
+        "E7"
+       ],
+       [
+        "A"
+       ],
+       [
+        "A",
+        "E7"
+       ],
+       [
+        "A",
+        "G/B"
+       ],
+       [
+        "C",
+        "G7"
+       ],
+       [
+        "C"
+       ],
+       [
+        "D",
+        "G7/F"
+       ],
+       [
+        "C7"
+       ]
+      ]
+     },
+     {
+      "name": "Last verse",
+      "bars": [
+       [
+        "F"
+       ],
+       [
+        "F"
+       ],
+       [
+        "C"
+       ],
+       [
+        "C"
+       ],
+       [
+        "C"
+       ],
+       [
+        "Am7"
+       ],
+       [
+        "G",
+        "C7"
+       ],
+       [
+        "F"
+       ]
+      ]
+     },
+     {
+      "name": "Ending (after the repeat)",
+      "bars": [
+       [
+        "F",
+        "D7"
+       ],
+       [
+        "G",
+        "C7"
+       ],
+       [
+        "F",
+        "D7"
+       ],
+       [
+        "G",
+        "C7"
+       ],
+       [
+        "F"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "chart-the-christmas-song",
+   "title": "The Christmas Song (Chestnuts Roasting on an Open Fire)",
+   "composer": "Mel Tormé and Robert Wells, 1946",
+   "cat": "Christmas",
+   "kind": "chart",
+   "badges": [
+    "Chord chart"
+   ],
+   "note": "",
+   "rq": "Chords from your own book, page 22, in the same key",
+   "featured": false,
+   "levels": {
+    "easy": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=72\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:C\n[V:1] \"C/E\"[EGc]4 \"F\"[FAc]2 \"G7\"[FGB]2 | \"C/G\"[EGc]8 | \"C/E\"[EGc]4 \"C7\"[EG_B]4 | \"F\"[FAc]4 \"Fm6/D\"[DF_A]4 |\n[V:2] E,,4 F,,2 G,,2 | G,,8 | E,,4 C,,4 | F,,4 D,,4 |\n[V:1] \"C/E\"[EGc]4 \"Fm\"[F_Ac]4 | \"C/G\"[EGc]4 \"F#m7\"[E^FA]4 | \"E\"[E^GB]4 \"Fm7\"[_EF_A]2 \"Bb7/F\"[DFA]2 | \"Ebmaj7\"[D_EG]4 \"G7/D\"[FGB]4 |\n[V:2] E,,4 F,,4 | G,,4 ^F,,4 | E,,4 F,,2 F,,2 | _E,,4 D,,4 |\n[V:1] \"C/E\"[EGc]4 \"G7\"[FGB]4 | \"C\"[EGc]4 \"Gm7/F\"[FG_B]2 \"C7/E\"[EGB]2 | \"F\"[FAc]4 \"E\"[E^GB]4 | \"Am/E\"[EAc]4 \"Fm\"[F_Ac]4 |\n[V:2] E,,4 G,,4 | C,,4 F,,2 E,,2 | F,,4 E,,4 | E,,4 F,,4 |\n[V:1] \"C/E\"[EGc]4 \"Bb7/Ab\"[DF_A]4 | \"C/G\"[EGc]4 \"F#m7\"[E^FA]4 | \"Em7\"[DEG]2 \"A7\"[^CEG]2 \"Dm7\"[FAc]2 \"G7/F\"[FGB]2 | \"C/E\"[EGc]8 |\n[V:2] E,,4 _A,,4 | G,,4 ^F,,4 | E,,2 A,,2 D,,2 F,,2 | E,,8 |\n[V:1] \"Gm7\"[FG_B]4 \"C7/E\"[EGB]4 | \"Gm7\"[FG_B]4 \"C7/E\"[EGB]4 | \"Gm7\"[FG_B]4 \"C7/E\"[EGB]4 | \"Fmaj7\"[EFA]8 |\n[V:2] G,,4 E,,4 | G,,4 E,,4 | G,,4 E,,4 | F,,8 |\n[V:1] \"Fm7\"[_EF_A]4 \"Bb7/D\"[DFA]4 | \"Ebmaj7\"[D_EG]8 | \"Am7/G\"[GAc]4 \"Ab7/Gb\"[_G_Ac]4 | \"Dm7/F\"[FAc]4 \"G\"[DGB]4 |\n[V:2] F,,4 D,,4 | _E,,8 | G,,4 _G,,4 | F,,4 G,,4 |\n[V:1] \"C/E\"[EGc]4 \"F\"[FAc]2 \"G7\"[FGB]2 | \"C/G\"[EGc]8 | \"C/E\"[EGc]4 \"C7/G\"[EG_B]4 | \"F\"[FAc]4 \"Fm6/D\"[DF_A]4 |\n[V:2] E,,4 F,,2 G,,2 | G,,8 | E,,4 G,,4 | F,,4 D,,4 |\n[V:1] \"C/E\"[EGc]4 \"Fm\"[F_Ac]4 | \"C/G\"[EGc]4 \"F#m7\"[E^FA]2 \"F7\"[_E=FA]2 | \"Em7\"[DEG]2 \"Am\"[EAc]2 \"Dm\"[DFA]2 \"G7/F\"[FGB]2 | \"C\"[EGc]4 \"Cadd9\"[DEG]4 |]\n[V:2] E,,4 F,,4 | G,,4 ^F,,2 =F,,2 | E,,2 A,,2 D,,2 F,,2 | C,,4 C,,4 |]",
+     "key": "C major",
+     "bars": 32,
+     "bpm": 72
+    },
+    "inter": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=72\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:C\n[V:1] \"C/E\"[EGc]4 \"F\"[FAc]2 \"G7\"[FGB]2 | \"C/G\"[EGc]4 [EGc]4 | \"C/E\"[EGc]4 \"C7\"[EG_B]4 | \"F\"[FAc]4 \"Fm6/D\"[DF_A]4 |\n[V:2] [E,,G,,C,]4 [F,,C,]2 [G,,F,]2 | [G,,C,E,]8 | [E,,G,,C,]4 [C,,_B,,E,]4 | [F,,C,]4 [D,,F,,_A,,]4 |\n[V:1] \"C/E\"[EGc]4 \"Fm\"[F_Ac]4 | \"C/G\"[EGc]4 \"F#m7\"[E^FA]4 | \"E\"[E^GB]4 \"Fm7\"[_EF_A]2 \"Bb7/F\"[DFA]2 | \"Ebmaj7\"[D_EG]4 \"G7/D\"[FGB]4 |\n[V:2] [E,,G,,C,]4 [F,,C,_A,]4 | [G,,C,E,]4 [^F,,E,]4 | [E,,B,,^G,]4 [F,,_E,_A,]2 [F,,_A,,_B,,]2 | [_E,,D,G,]4 [D,,F,,G,,]4 |\n[V:1] \"C/E\"[EGc]4 \"G7\"[FGB]4 | \"C\"[EGc]4 \"Gm7/F\"[FG_B]2 \"C7/E\"[EGB]2 | \"F\"[FAc]4 \"E\"[E^GB]4 | \"Am/E\"[EAc]4 \"Fm\"[F_Ac]4 |\n[V:2] [E,,G,,C,]4 [G,,F,]4 | [C,,G,,E,]4 [F,,G,,_B,,]2 [E,,G,,B,,]2 | [F,,C,]4 [E,,B,,^G,]4 | [E,,A,,C,]4 [F,,C,_A,]4 |\n[V:1] \"C/E\"[EGc]4 \"Bb7/Ab\"[DF_A]4 | \"C/G\"[EGc]4 \"F#m7\"[E^FA]4 | \"Em7\"[DEG]2 \"A7\"[^CEG]2 \"Dm7\"[FAc]2 \"G7/F\"[FGB]2 | \"C/E\"[EGc]4 [EGc]4 |\n[V:2] [E,,G,,C,]4 [_A,,_B,,D,]4 | [G,,C,E,]4 [^F,,E,]4 | [E,,D,G,]2 [A,,G,]2 [D,,C,F,]2 [F,,G,,B,,]2 | [E,,G,,C,]8 |\n[V:1] \"Gm7\"[FG_B]4 \"C7/E\"[EGB]4 | \"Gm7\"[FG_B]4 \"C7/E\"[EGB]4 | \"Gm7\"[FG_B]4 \"C7/E\"[EGB]4 | \"Fmaj7\"[EFA]4 [EFA]4 |\n[V:2] [G,,F,]4 [E,,G,,_B,,]4 | [G,,F,]4 [E,,G,,_B,,]4 | [G,,F,]4 [E,,G,,_B,,]4 | [F,,E,]8 |\n[V:1] \"Fm7\"[_EF_A]4 \"Bb7/D\"[DFA]4 | \"Ebmaj7\"[D_EG]4 [DEG]4 | \"Am7/G\"[GAc]4 \"Ab7/Gb\"[_G_Ac]4 | \"Dm7/F\"[FAc]4 \"G\"[DGB]4 |\n[V:2] [F,,_E,_A,]4 [D,,F,,_A,,]4 | [_E,,D,G,]8 | [G,,A,,C,]4 [_G,,_A,,C,]4 | [F,,A,,C,]4 [G,,D,]4 |\n[V:1] \"C/E\"[EGc]4 \"F\"[FAc]2 \"G7\"[FGB]2 | \"C/G\"[EGc]4 [EGc]4 | \"C/E\"[EGc]4 \"C7/G\"[EG_B]4 | \"F\"[FAc]4 \"Fm6/D\"[DF_A]4 |\n[V:2] [E,,G,,C,]4 [F,,C,]2 [G,,F,]2 | [G,,C,E,]8 | [E,,G,,C,]4 [G,,_B,,C,]4 | [F,,C,]4 [D,,F,,_A,,]4 |\n[V:1] \"C/E\"[EGc]4 \"Fm\"[F_Ac]4 | \"C/G\"[EGc]4 \"F#m7\"[E^FA]2 \"F7\"[_E=FA]2 | \"Em7\"[DEG]2 \"Am\"[EAc]2 \"Dm\"[DFA]2 \"G7/F\"[FGB]2 | \"C\"[EGc]4 \"Cadd9\"[DEG]4 |]\n[V:2] [E,,G,,C,]4 [F,,C,_A,]4 | [G,,C,E,]4 [^F,,E,]2 [=F,,_E,]2 | [E,,D,G,]2 [A,,E,]2 [D,,A,,F,]2 [F,,G,,B,,]2 | [C,,G,,E,]4 [C,,D,,E,,]4 |]",
+     "key": "C major",
+     "bars": 32,
+     "bpm": 72
+    },
+    "adv": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=72\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:C\n[V:1] \"C/E\"[EGc]2 [EGc][EGc] \"F\"[FAc]2 \"G7\"[FGB][EGc] | \"C/G\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] | \"C/E\"[EGc]2 [EGc][EGc] \"C7\"[EG_B]2 [EGB][FAc] | \"F\"[FAc]2 [FAc][FAc] \"Fm6/D\"[DF_A]2 [DFA][EGc] |\n[V:2] [E,,,E,,G,,C,E,]4 [F,,,F,,C,]2 [G,,,G,,F,]2 | [G,,,G,,C,E,G,]4 [G,,,G,,C,E,G,]4 | [E,,,E,,G,,C,E,]4 [C,,_B,,E,G,]4 | [F,,,F,,C,]4 [D,,F,,_A,,C,]4 |\n[V:1] \"C/E\"[EGc]2 [EGc][EGc] \"Fm\"[F_Ac]2 [FAc][EGc] | \"C/G\"[EGc]2 [EGc][EGc] \"F#m7\"[E^FA]2 [EFA][E^GB] | \"E\"[E^GB]2 [EGB][EGB] \"Fm7\"[_EF_A]2 \"Bb7/F\"[DFA][DE=G] | \"Ebmaj7\"[D_EG]2 [DEG][DEG] \"G7/D\"[FGB]2 [FGB][=EGc] |\n[V:2] [E,,,E,,G,,C,E,]4 [F,,,F,,C,_E,_A,]4 | [G,,,G,,C,E,G,]4 [^F,,,^F,,E,]4 | [E,,,E,,B,,^G,]4 [F,,,F,,_E,_A,]2 [F,,,F,,_A,,_B,,D,]2 | [_E,,D,G,]4 [D,,F,,G,,B,,]4 |\n[V:1] \"C/E\"[EGc]2 [EGc][EGc] \"G7\"[FGB]2 [FGB][EGc] | \"C\"[EGc]2 [EGc][EGc] \"Gm7/F\"[FG_B]2 \"C7/E\"[EGB][FAc] | \"F\"[FAc]2 [FAc][FAc] \"E\"[E^GB]2 [EGB][EAc] | \"Am/E\"[EAc]2 [EAc][EAc] \"Fm\"[F_Ac]2 [FAc][EGc] |\n[V:2] [E,,,E,,G,,C,E,]4 [G,,,G,,F,]4 | [C,,G,,E,]4 [F,,,F,,G,,_B,,D,]2 [E,,,E,,G,,B,,C,]2 | [F,,,F,,C,]4 [E,,,E,,B,,^G,]4 | [E,,,E,,A,,C,E,]4 [F,,,F,,C,_E,_A,]4 |\n[V:1] \"C/E\"[EGc]2 [EGc][EGc] \"Bb7/Ab\"[DF_A]2 [DFA][EGc] | \"C/G\"[EGc]2 [EGc][EGc] \"F#m7\"[E^FA]2 [EFA][DEG] | \"Em7\"[DEG]2 \"A7\"[^CEG][CEG] \"Dm7\"[FAc]2 \"G7/F\"[FGB][EGc] | \"C/E\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][FG_B] |\n[V:2] [E,,,E,,G,,C,E,]4 [_A,,,_A,,_B,,D,F,]4 | [G,,,G,,C,E,G,]4 [^F,,,^F,,E,]4 | [E,,,E,,D,G,]2 [A,,,A,,G,]2 [D,,C,F,]2 [F,,,F,,G,,B,,D,]2 | [E,,,E,,G,,C,E,]4 [E,,,E,,G,,C,E,]4 |\n[V:1] \"Gm7\"[FG_B]2 [FGB][FGB] \"C7/E\"[EGB]2 [EGB][FGB] | \"Gm7\"[FG_B]2 [FGB][FGB] \"C7/E\"[EGB]2 [EGB][FGB] | \"Gm7\"[FG_B]2 [FGB][FGB] \"C7/E\"[EGB]2 [EGB][EFA] | \"Fmaj7\"[EFA]2 [EFA][EFA] [EFA]2 [EFA][_EF_A] |\n[V:2] [G,,,G,,F,]4 [E,,,E,,G,,_B,,C,]4 | [G,,,G,,F,]4 [E,,,E,,G,,_B,,C,]4 | [G,,,G,,F,]4 [E,,,E,,G,,_B,,C,]4 | [F,,,F,,E,]4 [F,,,F,,E,]4 |\n[V:1] \"Fm7\"[_EF_A]2 [EFA][EFA] \"Bb7/D\"[DFA]2 [DFA][DEG] | \"Ebmaj7\"[D_EG]2 [DEG][DEG] [DEG]2 [DEG][GAc] | \"Am7/G\"[GAc]2 [GAc][GAc] \"Ab7/Gb\"[_G_Ac]2 [GAc][F=Ac] | \"Dm7/F\"[FAc]2 [FAc][FAc] \"G\"[DGB]2 [DGB][EGc] |\n[V:2] [F,,,F,,_E,_A,]4 [D,,F,,_A,,_B,,]4 | [_E,,D,G,]4 [E,,D,G,]4 | [G,,,G,,A,,C,E,]4 [_G,,,_G,,_A,,C,_E,]4 | [F,,,F,,A,,C,D,]4 [G,,,G,,D,]4 |\n[V:1] \"C/E\"[EGc]2 [EGc][EGc] \"F\"[FAc]2 \"G7\"[FGB][EGc] | \"C/G\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] | \"C/E\"[EGc]2 [EGc][EGc] \"C7/G\"[EG_B]2 [EGB][FAc] | \"F\"[FAc]2 [FAc][FAc] \"Fm6/D\"[DF_A]2 [DFA][EGc] |\n[V:2] [E,,,E,,G,,C,E,]4 [F,,,F,,C,]2 [G,,,G,,F,]2 | [G,,,G,,C,E,G,]4 [G,,,G,,C,E,G,]4 | [E,,,E,,G,,C,E,]4 [G,,,G,,_B,,C,E,]4 | [F,,,F,,C,]4 [D,,F,,_A,,C,]4 |\n[V:1] \"C/E\"[EGc]2 [EGc][EGc] \"Fm\"[F_Ac]2 [FAc][EGc] | \"C/G\"[EGc]2 [EGc][EGc] \"F#m7\"[E^FA]2 \"F7\"[_E=FA][D=EG] | \"Em7\"[DEG]2 \"Am\"[EAc][EAc] \"Dm\"[DFA]2 \"G7/F\"[FGB][EGc] | \"C\"[EGc]2 [EGc][EGc] \"Cadd9\"[DEG]2 [DEG][DEG] |]\n[V:2] [E,,,E,,G,,C,E,]4 [F,,,F,,C,_E,_A,]4 | [G,,,G,,C,E,G,]4 [^F,,,^F,,E,]2 [=F,,,=F,,_E,]2 | [E,,,E,,D,G,]2 [A,,,A,,E,G,]2 [D,,A,,C,F,]2 [F,,,F,,G,,B,,D,]2 | [C,,G,,E,]4 [C,,D,,E,,G,,]4 |]",
+     "key": "C major",
+     "bars": 32,
+     "bpm": 72
+    }
+   },
+   "status": "",
+   "chart": {
+    "key": "C major",
+    "feel": "Slowly, 4/4, about 72 BPM",
+    "sections": [
+     {
+      "name": "Verse 1",
+      "bars": [
+       [
+        "C/E",
+        "C/E",
+        "F",
+        "G7"
+       ],
+       [
+        "C/G"
+       ],
+       [
+        "C/E",
+        "C7"
+       ],
+       [
+        "F",
+        "Fm6/D"
+       ],
+       [
+        "C/E",
+        "Fm"
+       ],
+       [
+        "C/G",
+        "F#m7"
+       ],
+       [
+        "E",
+        "E",
+        "Fm7",
+        "Bb7/F"
+       ],
+       [
+        "Ebmaj7",
+        "G7/D"
+       ]
+      ]
+     },
+     {
+      "name": "Verse 2",
+      "bars": [
+       [
+        "C/E",
+        "G7"
+       ],
+       [
+        "C",
+        "C",
+        "Gm7/F",
+        "C7/E"
+       ],
+       [
+        "F",
+        "E"
+       ],
+       [
+        "Am/E",
+        "Fm"
+       ],
+       [
+        "C/E",
+        "Bb7/Ab"
+       ],
+       [
+        "C/G",
+        "F#m7"
+       ],
+       [
+        "Em7",
+        "A7",
+        "Dm7",
+        "G7/F"
+       ],
+       [
+        "C/E"
+       ]
+      ]
+     },
+     {
+      "name": "Bridge",
+      "bars": [
+       [
+        "Gm7",
+        "C7/E"
+       ],
+       [
+        "Gm7",
+        "C7/E"
+       ],
+       [
+        "Gm7",
+        "C7/E"
+       ],
+       [
+        "Fmaj7"
+       ],
+       [
+        "Fm7",
+        "Bb7/D"
+       ],
+       [
+        "Ebmaj7"
+       ],
+       [
+        "Am7/G",
+        "Ab7/Gb"
+       ],
+       [
+        "Dm7/F",
+        "G"
+       ]
+      ]
+     },
+     {
+      "name": "Last verse",
+      "bars": [
+       [
+        "C/E",
+        "C/E",
+        "F",
+        "G7"
+       ],
+       [
+        "C/G"
+       ],
+       [
+        "C/E",
+        "C7/G"
+       ],
+       [
+        "F",
+        "Fm6/D"
+       ],
+       [
+        "C/E",
+        "Fm"
+       ],
+       [
+        "C/G",
+        "C/G",
+        "F#m7",
+        "F7"
+       ],
+       [
+        "Em7",
+        "Am",
+        "Dm",
+        "G7/F"
+       ],
+       [
+        "C",
+        "Cadd9"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "chart-all-i-want-for-christmas-is-you",
+   "title": "All I Want for Christmas Is You",
+   "composer": "Mariah Carey and Walter Afanasieff, 1994",
+   "cat": "Christmas",
+   "kind": "chart",
+   "badges": [
+    "Chord chart"
+   ],
+   "note": "",
+   "rq": "Chords from your own book, page 6, in the same key",
+   "featured": false,
+   "levels": {
+    "easy": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=150\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:G\n[V:1] \"G\"[DGB]8 | \"C/G\"[EGc]4 \"D\"[DFA]4 | \"G\"[DGB]8 | \"G/B\"[DGB]8 |\n[V:2] G,,8 | G,,4 D,,4 | G,,8 | B,,,8 |\n[V:1] \"C\"[EGc]8 | \"Cm/Eb\"[_EGc]8 | \"G/D\"[DGB]6 \"B7/F#\"[^DFA]2 | \"Em\"[EGB]6 \"Cm6/Eb\"[_EGA]2 |\n[V:2] C,,8 | _E,,8 | D,,6 F,,2 | E,,6 _E,,2 |\n[V:1] \"G/D\"[DGB]4 \"E7\"[DE^G]4 | \"Am7/C\"[GAc]4 \"D7\"[FAc]4 | \"G/B\"[DGB]8 | \"Em/B\"[EGB]8 |\n[V:2] D,,4 E,,4 | C,,4 D,,4 | B,,,8 | B,,,8 |\n[V:1] \"C\"[EGc]8 | \"D\"[DFA]8 | \"G\"[DGB]8 | \"G\"[DGB]8 |\n[V:2] C,,8 | D,,8 | G,,8 | G,,8 |\n[V:1] \"G\"[DGB]8 | \"G\"[DGB]8 | \"C\"[EGc]8 | \"C\"[EGc]8 |\n[V:2] G,,8 | G,,8 | C,,8 | C,,8 |\n[V:1] \"Cm6/Eb\"[_EGA]8 | \"Cm6/Eb\"[_EGA]8 | \"G\"[DGB]8 | \"G\"[DGB]8 |\n[V:2] _E,,8 | _E,,8 | G,,8 | G,,8 |\n[V:1] \"G\"[DGB]8 | \"G\"[DGB]8 | \"C\"[EGc]8 | \"C\"[EGc]8 |\n[V:2] G,,8 | G,,8 | C,,8 | C,,8 |\n[V:1] \"Cm6/Eb\"[_EGA]8 | \"Cm6/Eb\"[_EGA]8 | \"G\"[DGB]8 | \"G\"[DGB]4 \"B\"[^DFB]4 |\n[V:2] _E,,8 | _E,,8 | G,,8 | G,,4 B,,,4 |\n[V:1] \"Em\"[EGB]8 | \"Em\"[EGB]4 \"Cm6/Eb\"[_EGA]4 | \"G/D\"[DGB]8 | \"E7\"[DE^G]8 |\n[V:2] E,,8 | E,,4 _E,,4 | D,,8 | E,,8 |\n[V:1] \"Am7\"[GAc]8 | \"D7\"[FAc]8 | \"D7\"[FAc]8 | \"D7\"[FAc]8 |\n[V:2] A,,8 | D,,8 | D,,8 | D,,8 |\n[V:1] \"G\"[DGB]8 | \"Em\"[EGB]8 | \"Am9\"[GAc]8 | \"D\"[DFA]8 |\n[V:2] G,,8 | E,,8 | A,,8 | D,,8 |\n[V:1] \"G\"[DGB]8 | \"Em\"[EGB]8 | \"Am9\"[GAc]8 | \"D\"[DFA]8 |\n[V:2] G,,8 | E,,8 | A,,8 | D,,8 |\n[V:1] \"G\"[DGB]8 |]\n[V:2] G,,8 |]",
+     "key": "G major",
+     "bars": 49,
+     "bpm": 150
+    },
+    "inter": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=150\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:G\n[V:1] \"G\"[DGB]4 [DGB]4 | \"C/G\"[EGc]4 \"D\"[DFA]4 | \"G\"[DGB]4 [DGB]4 | \"G/B\"[DGB]4 [DGB]4 |\n[V:2] [G,,D,]8 | [G,,C,E,]4 [D,,A,,F,]4 | [G,,D,]8 | [B,,,D,,G,,]8 |\n[V:1] \"C\"[EGc]4 [EGc]4 | \"Cm/Eb\"[_EGc]4 [EGc]4 | \"G/D\"[DGB]4 [DGB]2 \"B7/F#\"[^DFA]2 | \"Em\"[EGB]4 [EGB]2 \"Cm6/Eb\"[_EGA]2 |\n[V:2] [C,,G,,E,]8 | [_E,,G,,C,]8 | [D,,G,,B,,]6 [F,,A,,B,,]2 | [E,,B,,G,]6 [_E,,G,,A,,]2 |\n[V:1] \"G/D\"[DGB]4 \"E7\"[DE^G]4 | \"Am7/C\"[GAc]4 \"D7\"[FAc]4 | \"G/B\"[DGB]4 [DGB]4 | \"Em/B\"[EGB]4 [EGB]4 |\n[V:2] [D,,G,,B,,]4 [E,,D,^G,]4 | [C,,E,,G,,]4 [D,,C,F,]4 | [B,,,D,,G,,]8 | [B,,,E,,G,,]8 |\n[V:1] \"C\"[EGc]4 [EGc]4 | \"D\"[DFA]4 [DFA]4 | \"G\"[DGB]4 [DGB]4 | \"G\"[DGB]4 [DGB]4 |\n[V:2] [C,,G,,E,]8 | [D,,A,,F,]8 | [G,,D,]8 | [G,,D,]8 |\n[V:1] \"G\"[DGB]4 [DGB]4 | \"G\"[DGB]4 [DGB]4 | \"C\"[EGc]4 [EGc]4 | \"C\"[EGc]4 [EGc]4 |\n[V:2] [G,,D,]8 | [G,,D,]8 | [C,,G,,E,]8 | [C,,G,,E,]8 |\n[V:1] \"Cm6/Eb\"[_EGA]4 [EGA]4 | \"Cm6/Eb\"[_EGA]4 [EGA]4 | \"G\"[DGB]4 [DGB]4 | \"G\"[DGB]4 [DGB]4 |\n[V:2] [_E,,G,,A,,]8 | [_E,,G,,A,,]8 | [G,,D,]8 | [G,,D,]8 |\n[V:1] \"G\"[DGB]4 [DGB]4 | \"G\"[DGB]4 [DGB]4 | \"C\"[EGc]4 [EGc]4 | \"C\"[EGc]4 [EGc]4 |\n[V:2] [G,,D,]8 | [G,,D,]8 | [C,,G,,E,]8 | [C,,G,,E,]8 |\n[V:1] \"Cm6/Eb\"[_EGA]4 [EGA]4 | \"Cm6/Eb\"[_EGA]4 [EGA]4 | \"G\"[DGB]4 [DGB]4 | \"G\"[DGB]4 \"B\"[^DFB]4 |\n[V:2] [_E,,G,,A,,]8 | [_E,,G,,A,,]8 | [G,,D,]8 | [G,,D,]4 [B,,,F,,^D,]4 |\n[V:1] \"Em\"[EGB]4 [EGB]4 | \"Em\"[EGB]4 \"Cm6/Eb\"[_EGA]4 | \"G/D\"[DGB]4 [DGB]4 | \"E7\"[DE^G]4 [DEG]4 |\n[V:2] [E,,B,,G,]8 | [E,,B,,G,]4 [_E,,G,,A,,]4 | [D,,G,,B,,]8 | [E,,D,^G,]8 |\n[V:1] \"Am7\"[GAc]4 [GAc]4 | \"D7\"[FAc]4 [FAc]4 | \"D7\"[FAc]4 [FAc]4 | \"D7\"[FAc]4 [FAc]4 |\n[V:2] [A,,G,]8 | [D,,C,F,]8 | [D,,C,F,]8 | [D,,C,F,]8 |\n[V:1] \"G\"[DGB]4 [DGB]4 | \"Em\"[EGB]4 [EGB]4 | \"Am9\"[GAc]4 [GAc]4 | \"D\"[DFA]4 [DFA]4 |\n[V:2] [G,,D,]8 | [E,,B,,G,]8 | [A,,G,]8 | [D,,A,,F,]8 |\n[V:1] \"G\"[DGB]4 [DGB]4 | \"Em\"[EGB]4 [EGB]4 | \"Am9\"[GAc]4 [GAc]4 | \"D\"[DFA]4 [DFA]4 |\n[V:2] [G,,D,]8 | [E,,B,,G,]8 | [A,,G,]8 | [D,,A,,F,]8 |\n[V:1] \"G\"[DGB]4 [DGB]4 |]\n[V:2] [G,,D,]8 |]",
+     "key": "G major",
+     "bars": 49,
+     "bpm": 150
+    },
+    "adv": {
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=150\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:G\n[V:1] \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][EGc] | \"C/G\"[EGc]2 [EGc][EGc] \"D\"[DFA]2 [DFA][DGB] | \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][DGB] | \"G/B\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][EGc] |\n[V:2] [G,,,G,,D,]4 [G,,,G,,D,]4 | [G,,,G,,C,E,G,]4 [D,,A,,F,]4 | [G,,,G,,D,]4 [G,,,G,,D,]4 | [B,,,D,,G,,B,,]4 [B,,,D,,G,,B,,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][_EGc] | \"Cm/Eb\"[_EGc]2 [EGc][EGc] [EGc]2 [EGc][DGB] | \"G/D\"[DGB]2 [DGB][DGB] [DGB]2 \"B7/F#\"[^DFA][EGB] | \"Em\"[EGB]2 [EGB][EGB] [EGB]2 \"Cm6/Eb\"[_EGA][DGB] |\n[V:2] [C,,G,,E,]4 [C,,G,,E,]4 | [_E,,G,,C,_E,]4 [E,,G,,C,E,]4 | [D,,G,,B,,D,]4 [D,,G,,B,,D,]2 [F,,,F,,A,,B,,^D,]2 | [E,,,E,,B,,D,G,]4 [E,,,E,,B,,D,G,]2 [_E,,G,,A,,C,]2 |\n[V:1] \"G/D\"[DGB]2 [DGB][DGB] \"E7\"[DE^G]2 [DEG][=GAc] | \"Am7/C\"[GAc]2 [GAc][GAc] \"D7\"[FAc]2 [FAc][DGB] | \"G/B\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][EGB] | \"Em/B\"[EGB]2 [EGB][EGB] [EGB]2 [EGB][EGc] |\n[V:2] [D,,G,,B,,D,]4 [E,,,E,,D,^G,]4 | [C,,E,,G,,A,,]4 [D,,C,F,]4 | [B,,,D,,G,,B,,]4 [B,,,D,,G,,B,,]4 | [B,,,E,,G,,B,,]4 [B,,,E,,G,,B,,]4 |\n[V:1] \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][DFA] | \"D\"[DFA]2 [DFA][DFA] [DFA]2 [DFA][DGB] | \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][DGB] | \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][DGB] |\n[V:2] [C,,G,,E,]4 [C,,G,,E,]4 | [D,,A,,F,]4 [D,,A,,F,]4 | [G,,,G,,D,]4 [G,,,G,,D,]4 | [G,,,G,,D,]4 [G,,,G,,D,]4 |\n[V:1] \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][DGB] | \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][_EGA] |\n[V:2] [G,,,G,,D,]4 [G,,,G,,D,]4 | [G,,,G,,D,]4 [G,,,G,,D,]4 | [C,,G,,E,]4 [C,,G,,E,]4 | [C,,G,,E,]4 [C,,G,,E,]4 |\n[V:1] \"Cm6/Eb\"[_EGA]2 [EGA][EGA] [EGA]2 [EGA][EGA] | \"Cm6/Eb\"[_EGA]2 [EGA][EGA] [EGA]2 [EGA][DGB] | \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][DGB] | \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][DGB] |\n[V:2] [_E,,G,,A,,C,]4 [E,,G,,A,,C,]4 | [_E,,G,,A,,C,]4 [E,,G,,A,,C,]4 | [G,,,G,,D,]4 [G,,,G,,D,]4 | [G,,,G,,D,]4 [G,,,G,,D,]4 |\n[V:1] \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][DGB] | \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][EGc] | \"C\"[EGc]2 [EGc][EGc] [EGc]2 [EGc][_EGA] |\n[V:2] [G,,,G,,D,]4 [G,,,G,,D,]4 | [G,,,G,,D,]4 [G,,,G,,D,]4 | [C,,G,,E,]4 [C,,G,,E,]4 | [C,,G,,E,]4 [C,,G,,E,]4 |\n[V:1] \"Cm6/Eb\"[_EGA]2 [EGA][EGA] [EGA]2 [EGA][EGA] | \"Cm6/Eb\"[_EGA]2 [EGA][EGA] [EGA]2 [EGA][DGB] | \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][DGB] | \"G\"[DGB]2 [DGB][DGB] \"B\"[^DFB]2 [DFB][EGB] |\n[V:2] [_E,,G,,A,,C,]4 [E,,G,,A,,C,]4 | [_E,,G,,A,,C,]4 [E,,G,,A,,C,]4 | [G,,,G,,D,]4 [G,,,G,,D,]4 | [G,,,G,,D,]4 [B,,,F,,^D,^G,]4 |\n[V:1] \"Em\"[EGB]2 [EGB][EGB] [EGB]2 [EGB][EGB] | \"Em\"[EGB]2 [EGB][EGB] \"Cm6/Eb\"[_EGA]2 [EGA][DGB] | \"G/D\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][DE^G] | \"E7\"[DE^G]2 [DEG][DEG] [DEG]2 [DEG][=GAc] |\n[V:2] [E,,,E,,B,,D,G,]4 [E,,,E,,B,,D,G,]4 | [E,,,E,,B,,D,G,]4 [_E,,G,,A,,C,]4 | [D,,G,,B,,D,]4 [D,,G,,B,,D,]4 | [E,,,E,,D,^G,]4 [E,,,E,,D,G,]4 |\n[V:1] \"Am7\"[GAc]2 [GAc][GAc] [GAc]2 [GAc][FAc] | \"D7\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][FAc] | \"D7\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][FAc] | \"D7\"[FAc]2 [FAc][FAc] [FAc]2 [FAc][DGB] |\n[V:2] [A,,,A,,G,]4 [A,,,A,,G,]4 | [D,,C,F,]4 [D,,C,F,]4 | [D,,C,F,]4 [D,,C,F,]4 | [D,,C,F,]4 [D,,C,F,]4 |\n[V:1] \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][EGB] | \"Em\"[EGB]2 [EGB][EGB] [EGB]2 [EGB][GAc] | \"Am9\"[GAc]2 [GAc][GAc] [GAc]2 [GAc][DFA] | \"D\"[DFA]2 [DFA][DFA] [DFA]2 [DFA][DGB] |\n[V:2] [G,,,G,,D,]4 [G,,,G,,D,]4 | [E,,,E,,B,,D,G,]4 [E,,,E,,B,,D,G,]4 | [A,,,A,,G,]4 [A,,,A,,G,]4 | [D,,A,,F,]4 [D,,A,,F,]4 |\n[V:1] \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][EGB] | \"Em\"[EGB]2 [EGB][EGB] [EGB]2 [EGB][GAc] | \"Am9\"[GAc]2 [GAc][GAc] [GAc]2 [GAc][DFA] | \"D\"[DFA]2 [DFA][DFA] [DFA]2 [DFA][DGB] |\n[V:2] [G,,,G,,D,]4 [G,,,G,,D,]4 | [E,,,E,,B,,D,G,]4 [E,,,E,,B,,D,G,]4 | [A,,,A,,G,]4 [A,,,A,,G,]4 | [D,,A,,F,]4 [D,,A,,F,]4 |\n[V:1] \"G\"[DGB]2 [DGB][DGB] [DGB]2 [DGB][DGB] |]\n[V:2] [G,,,G,,D,]4 [G,,,G,,D,]4 |]",
+     "key": "G major",
+     "bars": 49,
+     "bpm": 150
+    }
+   },
+   "status": "",
+   "chart": {
+    "key": "G major",
+    "feel": "Free intro, then moderate shuffle, 4/4, about 150 BPM",
+    "sections": [
+     {
+      "name": "Intro (freely)",
+      "bars": [
+       [
+        "G"
+       ],
+       [
+        "C/G",
+        "D"
+       ]
+      ]
+     },
+     {
+      "name": "Slow verse (freely)",
+      "bars": [
+       [
+        "G"
+       ],
+       [
+        "G/B"
+       ],
+       [
+        "C"
+       ],
+       [
+        "Cm/Eb"
+       ],
+       [
+        "G/D",
+        "G/D",
+        "G/D",
+        "B7/F#"
+       ],
+       [
+        "Em",
+        "Em",
+        "Em",
+        "Cm6/Eb"
+       ],
+       [
+        "G/D",
+        "E7"
+       ],
+       [
+        "Am7/C",
+        "D7"
+       ]
+      ]
+     },
+     {
+      "name": "Vamp (in tempo)",
+      "bars": [
+       [
+        "G/B"
+       ],
+       [
+        "Em/B"
+       ],
+       [
+        "C"
+       ],
+       [
+        "D"
+       ]
+      ]
+     },
+     {
+      "name": "Verse",
+      "bars": [
+       [
+        "G"
+       ],
+       [
+        "G"
+       ],
+       [
+        "G"
+       ],
+       [
+        "G"
+       ],
+       [
+        "C"
+       ],
+       [
+        "C"
+       ],
+       [
+        "Cm6/Eb"
+       ],
+       [
+        "Cm6/Eb"
+       ],
+       [
+        "G"
+       ],
+       [
+        "G"
+       ],
+       [
+        "G"
+       ],
+       [
+        "G"
+       ],
+       [
+        "C"
+       ],
+       [
+        "C"
+       ],
+       [
+        "Cm6/Eb"
+       ],
+       [
+        "Cm6/Eb"
+       ]
+      ]
+     },
+     {
+      "name": "Refrain",
+      "bars": [
+       [
+        "G"
+       ],
+       [
+        "G",
+        "B"
+       ],
+       [
+        "Em"
+       ],
+       [
+        "Em",
+        "Cm6/Eb"
+       ],
+       [
+        "G/D"
+       ],
+       [
+        "E7"
+       ],
+       [
+        "Am7"
+       ],
+       [
+        "D7"
+       ],
+       [
+        "D7"
+       ],
+       [
+        "D7"
+       ]
+      ]
+     },
+     {
+      "name": "Tag (repeat)",
+      "bars": [
+       [
+        "G"
+       ],
+       [
+        "Em"
+       ],
+       [
+        "Am9"
+       ],
+       [
+        "D"
+       ],
+       [
+        "G"
+       ],
+       [
+        "Em"
+       ],
+       [
+        "Am9"
+       ],
+       [
+        "D"
+       ]
+      ]
+     },
+     {
+      "name": "Last bar",
+      "bars": [
+       [
+        "G"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
    "id": "skaters-waltz",
    "title": "The Skaters' Waltz",
    "composer": "Émile Waldteufel, 1882 (Les Patineurs)",
@@ -3736,6 +4992,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -3878,6 +5135,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -3988,6 +5246,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -4096,6 +5355,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -4216,6 +5476,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -4325,6 +5586,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -4451,6 +5713,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -4572,6 +5835,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -4640,6 +5904,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -4738,6 +6003,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -4831,6 +6097,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -4899,6 +6166,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -5007,6 +6275,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -5185,6 +6454,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -5285,6 +6555,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -5391,6 +6662,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -5527,6 +6799,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -5657,6 +6930,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -5812,6 +7086,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -5901,6 +7176,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -6025,6 +7301,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -6175,6 +7452,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -6320,6 +7598,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -6425,6 +7704,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -6518,6 +7798,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -6686,6 +7967,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -6819,6 +8101,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -6933,6 +8216,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -7035,6 +8319,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -7163,6 +8448,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -7295,6 +8581,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -7414,6 +8701,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -7558,6 +8846,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {
@@ -7684,6 +8973,7 @@ window.SONGBOOK = {
     "Chord chart"
    ],
    "note": "",
+   "rq": "",
    "featured": false,
    "levels": {
     "easy": {

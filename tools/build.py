@@ -48,7 +48,8 @@ for c in CHARTS:
     except Exception as e:
         problems.append('%s: %s' % (c['id'], e))
         continue
-    songs.append(dict(id=c['id'], title=c['title'], composer=c['artist'], cat='Pop Requests', kind='chart', badges=['Chord chart'], note='',
+    songs.append(dict(id=c['id'], title=c['title'], composer=c['artist'], cat=c.get('cat', 'Pop Requests'), kind='chart', badges=['Chord chart'], note=c.get('note', ''),
+                      rq=("Chords from your own book, page %d, in the same key" % c['page']) if c.get('page') else '',
                       featured=False, levels=a, status=c.get('status', ''),
                       chart=dict(key=c['key'], feel=c['feel'] + ', about %d BPM' % c['bpm'], sections=c['sections'])))
 for title, artist in REQUESTS:
@@ -61,7 +62,7 @@ for title, who, cat in PENDING:
 
 # Danny's status tags: 'play' = he can play it, 'learn' = he wants to learn it (charts carry their own).
 for s in songs:
-    if s['levels'] and (s['cat'] == 'Christmas' or s['id'] == 'auld-lang-syne'):
+    if s['levels'] and s['kind'] != 'chart' and (s['cat'] == 'Christmas' or s['id'] == 'auld-lang-syne'):
         s['status'] = 'play'
     s.setdefault('status', '')
 
