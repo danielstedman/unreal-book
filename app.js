@@ -171,11 +171,16 @@
     }
     function drawGrid() {
       var list = SONGS.filter(matches);
-      if (ui.cat === 'All' && !ui.q.trim()) {
-        list = list.filter(function (s) { return s.status === 'learn'; })
-          .concat(list.filter(function (s) { return s.status !== 'learn' && s.featured; }))
-          .concat(list.filter(function (s) { return s.status !== 'learn' && !s.featured; }));
+      /* Starred favourites first, then full sheet music (Danny's own song, then the ones he can play), chord-only charts after, requests last. */
+      function rank(s) {
+        if (favs[s.id]) return 0;
+        if (!levelsOf(s).length) return 6;
+        if (s.kind === 'chart') return s.status === 'play' ? 4 : 5;
+        return s.featured ? 1 : s.status === 'play' ? 2 : 3;
       }
+      list = list.map(function (s, i) { return { s: s, r: rank(s), i: i }; })
+        .sort(function (a, b) { return a.r - b.r || a.i - b.i; })
+        .map(function (x) { return x.s; });
       document.getElementById('count').textContent = list.length + (list.length === 1 ? ' song' : ' songs') + (ui.cat !== 'All' ? ' in ' + ui.cat : '') + (ui.q.trim() ? ' matching “' + ui.q.trim() + '”' : '');
       document.getElementById('grid').innerHTML = list.length ? list.map(cardHtml).join('') :
         '<p class="empty">' + (ui.cat === 'Favorites' ? 'No favorites yet. Tap the ☆ on any song to keep it here.' : ui.cat === 'I can play' || ui.cat === 'Learning' ? 'Nothing is tagged here yet.' : 'Nothing matches. Try a different word or category.') + '</p>';
