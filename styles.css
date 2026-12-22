@@ -114,6 +114,8 @@ a { color: #2c5a51; }
 .chart h3 { font-family: "Lilita One", "Arial Black", Impact, sans-serif; font-weight: 400; font-size: 1.05rem; margin: 10px 0 6px; letter-spacing: .04em; }
 .chart h3:first-of-type { margin-top: 4px; }
 .chart .kv { font-size: .95rem; margin: 0; }
+.chart .order { font-size: .9rem; margin: 6px 0 2px; color: #3a3832; line-height: 1.45; }
+.chart h3 .num { display: inline-block; min-width: 1.5em; height: 1.5em; line-height: 1.5em; margin-right: 6px; border-radius: 999px; background: #1d1d1b; color: #f3ecd9; text-align: center; font-size: .85em; }
 .chart .bars { display: flex; flex-wrap: wrap; margin: 0 -3px; }
 .chart .bar { width: 24%; width: calc(25% - 6px); margin: 0 3px 6px; border: 1.5px solid #1d1d1b; border-radius: 8px; min-height: 46px; display: flex; align-items: center; justify-content: space-around; font-weight: 700; padding: 2px 4px; background: #fff; font-size: 1rem; text-align: center; }
 .chart .bar span { margin: 0 2px; }
@@ -173,6 +175,21 @@ input[type=range] { width: 100%; height: 34px; accent-color: #5fa596; margin: 0;
   .chart .bar.tight { font-size: .95rem; }
   .book-page { padding: 16px 8px; }
 }
+
+/* ------------------------------------------------------------ chord fingering sheet */
+.chart .bar span { cursor: pointer; border-bottom: 1px dotted #8a8674; }
+.chordchips { margin: 0 0 12px; }
+.chordchips .lbl { display: block; font-size: .88rem; color: #55534b; margin-bottom: 6px; }
+.cchip { margin: 0 6px 6px 0; min-height: 40px; padding: 4px 12px; border-radius: 10px; border: 1.5px solid #1d1d1b; background: #fff; font-weight: 700; font-size: .98rem; }
+.chordsheet { position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 60; background: rgba(20, 20, 18, .55); display: flex; align-items: flex-end; justify-content: center; }
+.chordsheet .inner { position: relative; width: 100%; max-width: 460px; max-height: 92%; overflow: auto; -webkit-overflow-scrolling: touch; background: #fbf7ea; border: 2px solid #1d1d1b; border-bottom: 0; border-radius: 18px 18px 0 0; padding: 16px 18px 22px; padding-bottom: calc(22px + env(safe-area-inset-bottom)); }
+.chordsheet h3 { font-family: "Lilita One", "Arial Black", Impact, sans-serif; font-weight: 400; font-size: 1.9rem; margin: 0 48px 10px 0; line-height: 1.1; }
+.chordsheet h3 small { display: block; font-family: Lora, Georgia, serif; font-size: .95rem; font-weight: 400; color: #55534b; margin-top: 2px; }
+.chordsheet .kb svg { display: block; width: 100%; height: auto; }
+.chordsheet p { margin: 10px 0 0; font-size: 1rem; line-height: 1.45; }
+.chordsheet .notes { font-size: 1.1rem; }
+.chordsheet .fine { font-size: .85rem; color: #55534b; font-style: italic; }
+.chordsheet .x { position: absolute; right: 12px; top: 12px; width: 44px; height: 44px; border-radius: 12px; border: 2px solid #1d1d1b; background: #fff; font-size: 1.1rem; }
 
 /* ------------------------------------------------------------ print */
 @page { size: letter; margin: 0.55in 0.55in 0.6in 0.85in; }

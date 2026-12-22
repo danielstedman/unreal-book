@@ -506,19 +506,20 @@ CHARTS = [
          cat='Christmas', key='F major', page=25, note='Verse only so far: the bridge is on the next page of the book, which was not in the photos.', abckey='F',
          feel='Slow jazz waltz, 3/4', bpm=84, M='3/4', sections=[
         ('Intro', 'Fmaj9|C13b9|Fmaj9|C13b9'),
-        ('Verse (play twice)', 'Fmaj9|Eb13#11|Fmaj9|Eb13#11|Bm7b5 Bm7b5 Bbm|Am7 Am7 Abm|Gm7 Gm7 Bb|Fmaj9')]),
+        ('Verse', 'Fmaj9|Eb13#11|Fmaj9|Eb13#11|Bm7b5 Bm7b5 Bbm|Am7 Am7 Abm|Gm7 Gm7 Bb|Fmaj9')]),
     dict(id='chart-white-christmas', title='White Christmas', artist='Irving Berlin, 1942',
          cat='Christmas', key='C major', page=142, abckey='C', feel='Slowly, 4/4', bpm=80, sections=[
         ('Intro', 'Cmaj7|Cmaj7|C|G7'),
         ('First half', 'C|Dm/A C/G C/G C/G|Dm7|G13|F|G|C/E|C/E C/E Dm7/F G/B|C Cmaj7|C7|F|Bb7|C/G|Dm/A C/G D7/F# D7/F#|Dm7/F|G7/F'),
-        ('Second half', 'C|Dm/A C/G C/G C/G|Dm7|G13|F|G|C/E|C/E C/E Dm7/F G/B|C Cmaj7|C7|F|Fm|C C#dim7|Dm7 G7|C|Dm7 Dm7 Dm7 G'),
-        ('Ending (second time)', 'C|G7|Cadd9|Cadd9')]),
+        ('Second half', 'C|Dm/A C/G C/G C/G|Dm7|G13|F|G|C/E|C/E C/E Dm7/F G/B|C Cmaj7|C7|F|Fm|C C#dim7|Dm7 G7'),
+        ('Turnaround', 'C|Dm7 Dm7 Dm7 G'),
+        ('Ending', 'C|G7|Cadd9|Cadd9')]),
     dict(id='chart-winter-wonderland', title='Winter Wonderland', artist='Felix Bernard and Dick Smith, 1934',
          cat='Christmas', key='F major', page=148, abckey='F', feel='Moderate swing, 4/4', bpm=116, sections=[
-        ('Verse (twice)', 'F|F|C|C|C|C|G C7|F'),
+        ('Verse', 'F|F|C|C|C|C|G C7|F'),
         ('Bridge', 'A E7|A|A E7|A G/B|C G7|C|D G7/F|C7'),
         ('Last verse', 'F|F|C|C|C|Am7|G C7|F'),
-        ('Ending (after the repeat)', 'F D7|G C7|F D7|G C7|F')]),
+        ('Ending', 'F D7|G C7|F D7|G C7|F')]),
     dict(id='chart-the-christmas-song', title='The Christmas Song (Chestnuts Roasting on an Open Fire)', artist='Mel Tormé and Robert Wells, 1946',
          cat='Christmas', key='C major', page=22, abckey='C', feel='Slowly, 4/4', bpm=72, sections=[
         ('Verse 1', 'C/E C/E F G7|C/G|C/E C7|F Fm6/D|C/E Fm|C/G F#m7|E E Fm7 Bb7/F|Ebmaj7 G7/D'),
@@ -532,11 +533,90 @@ CHARTS = [
         ('Vamp (in tempo)', 'G/B|Em/B|C|D'),
         ('Verse', 'G|G|G|G|C|C|Cm6/Eb|Cm6/Eb|G|G|G|G|C|C|Cm6/Eb|Cm6/Eb'),
         ('Refrain', 'G|G B|Em|Em Cm6/Eb|G/D|E7|Am7|D7|D7|D7'),
-        ('Tag (repeat)', 'G|Em|Am9|D|G|Em|Am9|D'),
+        ('Tag', 'G|Em|Am9|D'),
         ('Last bar', 'G')]),
 ]
 for c in CHARTS:
     c['sections'] = [dict(name=n, bars=bars(b)) for n, b in c['sections']]
+
+# Play order: the sections written out from the first bar to the last, so the chart reads straight down the page.
+# A token is 'Section', 'Label=Section' or either with '*2' (play it twice in a row).  A section used more than
+# once is numbered automatically.  The Christmas orders follow the repeats printed in Danny's book; the others
+# follow the best-known recording, from memory, and are flagged in the app as something to check.
+ORDER = {
+    'chart-let-it-be': 'Intro, Verse, Chorus, Verse, Chorus, Chorus, Solo (verse chords)=Verse, Chorus, Verse, Chorus, Chorus',
+    'chart-yesterday': 'Verse 1=Verse (7 bars), Verse 2=Verse (7 bars), Bridge, Verse 3=Verse (7 bars), Bridge, Verse 4=Verse (7 bars)',
+    'chart-hey-jude': 'Verse, Verse, Bridge, Verse, Bridge, Verse, Outro (repeat and fade)=Outro*4',
+    'chart-in-my-life': 'Intro, Verse, Chorus, Intro, Verse, Chorus, Solo (verse chords)=Verse, Chorus, Intro',
+    'chart-imagine': 'Intro=Intro / Verse, Verse 1=Intro / Verse*2, Bridge, Verse 2=Intro / Verse*2, Bridge, Chorus, Verse 3=Intro / Verse*2, Bridge, Chorus',
+    'chart-your-song': 'Intro, Verse, Verse, Chorus, Intro, Verse, Verse, Chorus, Outro=Intro',
+    'chart-piano-man': 'Verse 1=Verse / Chorus*2, Interlude, Chorus=Verse / Chorus, Verse 2=Verse / Chorus*2, Interlude, Verse 3=Verse / Chorus*2, Chorus=Verse / Chorus, Verse 4=Verse / Chorus*2, Interlude, Chorus=Verse / Chorus',
+    'chart-turn-the-page': 'Verse 1=Verse*2, Chorus, Verse 2=Verse*2, Chorus, Verse 3=Verse*2, Chorus',
+    'chart-the-long-and-winding-road': 'Verse, Verse, Bridge, Verse, Solo (bridge chords)=Bridge, Verse',
+    'chart-tiny-dancer': 'Intro, Verse, Intro, Pre-chorus, Chorus, Intro, Verse, Pre-chorus, Chorus, Outro=Intro',
+    'chart-rocket-man': 'Verse, Verse, Chorus, Chorus, Verse, Verse, Chorus, Chorus',
+    'chart-candle-in-the-wind': 'Verse 1=Verse*2, Chorus, Verse 2=Verse*2, Chorus, Verse 3=Verse*2, Chorus',
+    'chart-don-t-let-the-sun-go-down-on-me': 'Intro, Verse, Verse, Chorus, Verse, Chorus, Chorus',
+    'chart-night-moves': 'Intro=Intro / Verse, Verse 1=Intro / Verse*4, Chorus, Verse 2=Intro / Verse*4, Chorus, Bridge, Outro=Intro / Verse*4',
+    'chart-against-the-wind': 'Verse, Chorus, Verse, Chorus, Solo (verse chords)=Verse, Bridge=Pre-chorus, Chorus, Chorus',
+    'chart-we-ve-got-tonight': 'Verse, Verse, Chorus, Verse, Chorus, Chorus',
+    'chart-still-the-same': 'Verse 1=Intro / Verse, Verse 2=Intro / Verse, Chorus, Verse 3=Intro / Verse, Chorus',
+    'chart-we-belong': 'Verse, Verse, Pre-chorus, Chorus, Verse, Pre-chorus, Chorus, Chorus',
+    'chart-i-want-to-know-what-love-is': 'Intro, Verse, Verse, Pre-chorus, Chorus 1=Chorus (one source), Verse, Pre-chorus, Chorus 2=Chorus (one source), Chorus 3=Chorus (one source)',
+    'chart-turn-turn-turn': 'Chorus, Verse, Chorus, Verse, Chorus, Verse, Chorus, Verse',
+    'chart-goodbye-yellow-brick-road': 'Intro, Verse, Chorus, Verse, Chorus',
+    'chart-pure-imagination': 'Verse, Verse, Bridge, Last verse',
+    'chart-don-t-dream-it-s-over': 'Intro, Verse, Chorus, Verse, Chorus, Solo (verse chords)=Verse, Verse, Chorus, Chorus',
+    'chart-i-shall-be-released': 'Verse, Chorus, Verse, Chorus, Verse, Chorus',
+    'chart-perfect-day': 'Intro, Verse, Chorus, Verse, Chorus',
+    'chart-strange-currencies': 'Intro=Intro / Verse, Verse 1=Intro / Verse, Chorus 1=Chorus (one source), Verse 2=Intro / Verse, Chorus 2=Chorus (one source), Bridge, Verse 3=Intro / Verse, Chorus 3=Chorus (one source)',
+    'chart-what-a-wonderful-world': 'Intro, Verse, Verse, Bridge, Verse',
+    'chart-hard-to-say-i-m-sorry': 'Verse, Pre-chorus, Chorus, Verse, Pre-chorus, Chorus',
+    'chart-if-you-leave-me-now': 'Verse, Verse, Chorus, Solo (verse chords)=Verse, Chorus, Verse',
+    'chart-sweet-caroline': 'Intro, Verse, Verse, Pre-chorus, Chorus, Verse, Verse, Pre-chorus, Chorus, Chorus',
+}
+BOOK_ORDER = {
+    'chart-christmas-time-is-here': 'Intro, Verse, Verse',
+    'chart-white-christmas': 'Intro, First half, Second half, Turnaround, First half (repeat)=First half, Second half (repeat)=Second half, Ending',
+    'chart-winter-wonderland': 'Verse, Verse, Bridge, Verse 3=Last verse, Verse 4=Verse, Verse 5=Verse, Bridge, Verse 6=Last verse, Ending',
+    'chart-all-i-want-for-christmas-is-you': 'Intro (freely), Slow verse (freely), Vamp (in tempo), Verse, Refrain, Tag, Tag, Tag, Last bar',
+}
+
+
+def play_order(c, spec):
+    by = dict((x['name'], x['bars']) for x in c['sections'])
+    toks = []
+    for t in [t.strip() for t in spec.split(',')]:
+        n = 1
+        if '*' in t:
+            t, n = t.rsplit('*', 1)
+            n = int(n)
+        label, sec = t.split('=', 1) if '=' in t else (None, t)
+        if sec not in by:
+            raise ValueError('%s: no section %r' % (c['id'], sec))
+        toks.append([label, sec, n])
+    plain = [sec for label, sec, n in toks if label is None]
+    seen = {}
+    out = []
+    for label, sec, n in toks:
+        if label is None:
+            label = sec
+            if plain.count(sec) > 1:
+                seen[sec] = seen.get(sec, 0) + 1
+                label = '%s %d' % (sec, seen[sec])
+        out.append(dict(name=label, bars=by[sec] * n))
+    return out
+
+
+for c in CHARTS:
+    if c['id'] in ORDER:
+        c['sections'] = play_order(c, ORDER[c['id']])
+        c['order'] = 'recording'
+    elif c['id'] in BOOK_ORDER:
+        c['sections'] = play_order(c, BOOK_ORDER[c['id']])
+        c['order'] = 'book'
+    elif c.get('page'):
+        c['order'] = 'book'
 
 # Still only requests: the chord pages found for this one are different arrangements that do not agree.
 REQUESTS = [

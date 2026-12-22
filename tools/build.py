@@ -51,7 +51,7 @@ for c in CHARTS:
     songs.append(dict(id=c['id'], title=c['title'], composer=c['artist'], cat=c.get('cat', 'Pop Requests'), kind='chart', badges=['Chord chart'], note=c.get('note', ''),
                       rq=("Chords from your own book, page %d, in the same key" % c['page']) if c.get('page') else '',
                       featured=False, levels=a, status=c.get('status', ''),
-                      chart=dict(key=c['key'], feel=c['feel'] + ', about %d BPM' % c['bpm'], sections=c['sections'])))
+                      chart=dict(key=c['key'], feel=c['feel'] + ', about %d BPM' % c['bpm'], sections=c['sections'], order=c.get('order', ''))))
 for title, artist in REQUESTS:
     songs.append(dict(id='req-' + re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-'), title=title, composer=artist, cat='Pop Requests',
                       kind='request', badges=[], note='', featured=False, levels={}))

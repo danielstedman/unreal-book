@@ -85,6 +85,7 @@
   function route() {
     Player.dispose();
     Awake.off();
+    Chords.close();
     var h = window.location.hash.replace(/^#\/?/, '');
     var parts = h.split('/');
     if (parts[0] === 'library') renderLibrary();
@@ -422,16 +423,119 @@
   };
   window.DUB_PLAYER = Player;
 
+  /* ---------------------------------------------------------------- tap a chord: keyboard picture and fingering */
+  var Chords = (function () {
+    var LET = 'CDEFGAB', SEMI = [0, 2, 4, 5, 7, 9, 11];
+    var PCNAME = ['C', 'D♭', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B♭', 'B'];
+    var T3 = [2, 4], m3 = [2, 3], P5 = [4, 7], d5 = [4, 6], a5 = [4, 8], b7 = [6, 10], M7 = [6, 11], d7 = [6, 9], S6 = [5, 9];
+    /* quality -> [tones above the root as (letter steps, semitones)], [colour notes left out of the basic shape], plain name */
+    var Q = {
+      '': [[T3, P5], [], 'major'], 'm': [[m3, P5], [], 'minor'],
+      '7': [[T3, P5, b7], [], 'seventh'], 'maj7': [[T3, P5, M7], [], 'major seventh'], 'm7': [[m3, P5, b7], [], 'minor seventh'],
+      '6': [[T3, P5, S6], [], 'sixth'], 'm6': [[m3, P5, S6], [], 'minor sixth'],
+      'dim': [[m3, d5], [], 'diminished'], 'dim7': [[m3, d5, d7], [], 'diminished seventh'], 'm7b5': [[m3, d5, b7], [], 'half-diminished'],
+      'aug': [[T3, a5], [], 'augmented'], '+': [[T3, a5], [], 'augmented'],
+      'sus4': [[[3, 5], P5], [], 'suspended fourth'], 'sus': [[[3, 5], P5], [], 'suspended fourth'], 'sus2': [[[1, 2], P5], [], 'suspended second'],
+      '5': [[P5], [], 'fifth (no third)'], '7sus4': [[[3, 5], P5, b7], [], 'seventh, suspended fourth'], '7sus': [[[3, 5], P5, b7], [], 'seventh, suspended fourth'],
+      'add9': [[[1, 2], T3, P5], [], 'added ninth'], 'add2': [[[1, 2], T3, P5], [], 'added second'], 'madd9': [[[1, 2], m3, P5], [], 'minor, added ninth'],
+      '9': [[T3, P5, b7], [[8, 14, '9th']], 'ninth'], 'maj9': [[T3, P5, M7], [[8, 14, '9th']], 'major ninth'], 'm9': [[m3, P5, b7], [[8, 14, '9th']], 'minor ninth'],
+      '11': [[[3, 5], P5, b7], [[8, 14, '9th']], 'eleventh'], 'm11': [[m3, P5, b7], [[10, 17, '11th']], 'minor eleventh'],
+      '13': [[T3, P5, b7], [[12, 21, '13th']], 'thirteenth'], '13b9': [[T3, P5, b7], [[8, 13, 'flat 9th'], [12, 21, '13th']], 'thirteenth, flat nine'],
+      '13#11': [[T3, P5, b7], [[10, 18, 'sharp 11th'], [12, 21, '13th']], 'thirteenth, sharp eleven'],
+      '7b9': [[T3, P5, b7], [[8, 13, 'flat 9th']], 'seventh, flat nine'], '7#9': [[T3, P5, b7], [[8, 15, 'sharp 9th']], 'seventh, sharp nine'],
+      '7#5': [[T3, a5, b7], [], 'seventh, sharp five'], 'aug7': [[T3, a5, b7], [], 'augmented seventh'], 'mmaj7': [[m3, P5, M7], [], 'minor, major seventh']
+    };
+    function pretty(x) { return x.replace(/#/g, '♯').replace(/([A-G])b/g, '$1♭').replace(/b(\d)/g, '♭$1'); }
+    function tone(li, rs, steps, semis) {
+      var l2 = li + steps, nat = SEMI[l2 % 7] + 12 * Math.floor(l2 / 7), acc = rs + semis - nat;
+      var name = LET.charAt(l2 % 7) + (acc === 1 ? '♯' : acc === -1 ? '♭' : '');
+      if (acc > 1 || acc < -1) name = PCNAME[(((rs + semis) % 12) + 12) % 12];
+      return name;
+    }
+    function parse(sym) {
+      var m = /^([A-G])([#b]?)([^\/]*)(?:\/([A-G][#b]?))?$/.exec(sym);
+      if (!m || !Q.hasOwnProperty(m[3])) return null;
+      var q = Q[m[3]], li = LET.indexOf(m[1]), ra = m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0, rs = SEMI[li] + ra;
+      var base = ((rs % 12) + 12) % 12;
+      var notes = [{ name: pretty(m[1] + m[2]), key: base }];
+      q[0].forEach(function (t) { notes.push({ name: tone(li, rs, t[0], t[1]), key: base + t[1] }); });
+      notes.sort(function (a, b) { return a.key - b.key; });
+      var extra = q[1].map(function (t) { return t[2] + ' (' + tone(li, rs, t[0], t[1]) + ')'; });
+      return { sym: sym, root: pretty(m[1] + m[2]), kind: q[2], notes: notes, extra: extra, bass: m[4] ? pretty(m[4]) : '' };
+    }
+    function keyboard(notes) {
+      var W = 22, H = 112, BW = 14, BH = 68, on = {}, i, pc, x, svg = '';
+      notes.forEach(function (n, k) { on[n.key] = k + 1; });
+      var WI = { 0: 0, 2: 1, 4: 2, 5: 3, 7: 4, 9: 5, 11: 6 };
+      function finger(k) { return notes.length === 2 ? [1, 5][k - 1] : notes.length === 3 ? [1, 3, 5][k - 1] : notes.length === 4 ? [1, 2, 3, 5][k - 1] : k; }
+      for (i = 0; i < 24; i++) {
+        pc = i % 12; if (!WI.hasOwnProperty(pc)) continue;
+        x = (7 * Math.floor(i / 12) + WI[pc]) * W;
+        svg += '<rect x="' + x + '" y="0" width="' + W + '" height="' + H + '" fill="' + (on[i] ? '#5fa596' : '#fff') + '" stroke="#1d1d1b" stroke-width="1.5"/>';
+        if (on[i]) svg += '<circle cx="' + (x + W / 2) + '" cy="' + (H - 16) + '" r="9" fill="#1d1d1b"/><text x="' + (x + W / 2) + '" y="' + (H - 11.5) + '" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">' + finger(on[i]) + '</text>';
+      }
+      for (i = 0; i < 24; i++) {
+        pc = i % 12; if (WI.hasOwnProperty(pc)) continue;
+        x = (7 * Math.floor(i / 12) + WI[pc - 1] + 1) * W - BW / 2;
+        svg += '<rect x="' + x + '" y="0" width="' + BW + '" height="' + BH + '" fill="' + (on[i] ? '#3f7d70' : '#1d1d1b') + '" stroke="#1d1d1b" stroke-width="1.5"/>';
+        if (on[i]) svg += '<circle cx="' + (x + BW / 2) + '" cy="' + (BH - 13) + '" r="8" fill="#fff"/><text x="' + (x + BW / 2) + '" y="' + (BH - 9) + '" font-size="11" font-weight="700" text-anchor="middle" fill="#1d1d1b">' + finger(on[i]) + '</text>';
+      }
+      return '<svg viewBox="-2 -2 ' + (14 * W + 4) + ' ' + (H + 4) + '" role="img" aria-label="Piano keyboard">' + svg + '</svg>';
+    }
+    function html(sym) {
+      var c = parse(sym), n, rh, lh;
+      if (!c) return '<h3>' + esc(pretty(sym)) + '</h3><p>No diagram for this chord yet.</p>';
+      n = c.notes.length;
+      rh = n === 2 ? '1 – 5' : n === 3 ? '1 – 3 – 5' : '1 – 2 – 3 – 5';
+      lh = n === 2 ? '5 – 1' : n === 3 ? '5 – 3 – 1' : '5 – 3 – 2 – 1';
+      return '<h3>' + esc(pretty(sym)) + ' <small>' + esc(c.root + ' ' + c.kind) + '</small></h3>' +
+        '<div class="kb">' + keyboard(c.notes) + '</div>' +
+        '<p class="notes"><b>Notes, low to high:</b> ' + c.notes.map(function (x) { return esc(x.name); }).join(' – ') + '</p>' +
+        '<p><b>Right hand:</b> fingers ' + rh + ' (thumb on ' + esc(c.notes[0].name) + '), as numbered on the keys.<br><b>Left hand:</b> same keys an octave lower, fingers ' + lh + '.</p>' +
+        (c.bass ? '<p><b>Bass note:</b> the “/' + esc(c.bass) + '” means the left hand plays a single ' + esc(c.bass) + ' underneath.</p>' : '') +
+        (c.extra.length ? '<p><b>Colour note' + (c.extra.length > 1 ? 's' : '') + ':</b> ' + esc(c.extra.join(' and ')) + ', left out of this basic shape. Add on top if you can reach.</p>' : '') +
+        '<p class="fine">Root position, the standard beginner fingering. 1 is the thumb, 5 the little finger.</p>';
+    }
+    function close() { var el = document.getElementById('chordsheet'); if (el) el.parentNode.removeChild(el); }
+    function open(sym) {
+      close();
+      var el = document.createElement('div');
+      el.id = 'chordsheet'; el.className = 'chordsheet';
+      el.innerHTML = '<div class="inner" role="dialog" aria-label="Chord fingering"><button class="x" aria-label="Close">✕</button>' + html(sym) + '</div>';
+      el.addEventListener('click', function (e) { if (e.target === el || (e.target.className === 'x')) close(); });
+      document.body.appendChild(el);
+    }
+    function chips(abc) {
+      var re = /"([A-G][^"]*)"/g, m, seen = {}, out = [];
+      while ((m = re.exec(abc || ''))) { if (!seen[m[1]] && parse(m[1])) { seen[m[1]] = 1; out.push(m[1]); } }
+      if (!out.length) return '';
+      return '<div class="chordchips no-print"><span class="lbl">Chords in this song (tap for fingering):</span>' +
+        out.map(function (x) { return '<button class="cchip" data-chord="' + esc(x) + '">' + esc(pretty(x)) + '</button>'; }).join('') + '</div>';
+    }
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      while (t && t !== document.body) {
+        if (t.getAttribute && t.getAttribute('data-chord')) { open(t.getAttribute('data-chord')); return; }
+        t = t.parentNode;
+      }
+    });
+    return { open: open, close: close, chips: chips, parse: parse };
+  })();
+  window.DUB_CHORDS = Chords;
+
   /* ---------------------------------------------------------------- song view */
   function chartHtml(s) {
     var c = s.chart; if (!c) return '';
     var h = '<section class="chart" aria-label="Chord chart"><p class="kv"><b>Key:</b> ' + esc(c.key) + ' &nbsp;·&nbsp; <b>Feel:</b> ' + esc(c.feel) + '</p>';
-    c.sections.forEach(function (sec) {
-      h += '<h3>' + esc(sec.name) + '</h3><div class="bars">' + sec.bars.map(function (b) {
+    if (c.order) h += '<p class="order"><b>Play order:</b> ' + c.sections.map(function (sec) { return esc(sec.name); }).join(' → ') + '</p>';
+    c.sections.forEach(function (sec, si) {
+      h += '<h3>' + (c.order ? '<span class="num">' + (si + 1) + '</span>' : '') + esc(sec.name) + '</h3><div class="bars">' + sec.bars.map(function (b) {
         var u = b.filter(function (x, i) { return i === 0 || x !== b[i - 1]; });
-        return '<div class="bar' + (u.length > 2 ? ' tight' : '') + '">' + u.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>';
+        return '<div class="bar' + (u.length > 2 ? ' tight' : '') + '">' + u.map(function (x) { return '<span data-chord="' + esc(x) + '">' + esc(x) + '</span>'; }).join('') + '</div>';
       }).join('') + '</div>';
     });
+    if (c.order === 'recording') h += '<p class="disc">The sections are written out in playing order, top to bottom. The order follows the best-known recording and has not been checked against a score.</p>';
+    else if (c.order === 'book') h += '<p class="disc">The sections are written out in playing order, top to bottom, following the repeats in your book.</p>';
     h += '<p class="disc">Chord chart: check against your own sheet music. Chords only — no melody. ' + esc(s.rq || REQUEST_NOTE) + '.</p></section>';
     return h;
   }
@@ -461,6 +565,7 @@
       }).join('') + '</div>' : '') +
       '<p class="info" id="info"></p>' +
       chartHtml(s) +
+      (s.chart ? '' : Chords.chips(s.levels[level].abc)) +
       (s.chart ? '<h3 class="subh no-print">The chords, written out</h3>' : '') +
       ((s.verses && s.verses.length) || hasWords(s.levels[level]) ? '<p class="no-print lyr"><button class="btn btn-small" id="lyrbtn" aria-pressed="' + (lyricsOn ? 'true' : 'false') + '">' + (lyricsOn ? 'Hide words' : 'Show words') + '</button></p>' : '') +
       '<div class="paper" id="paper"></div>' +
