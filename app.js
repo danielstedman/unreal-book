@@ -516,6 +516,10 @@
       var t = e.target;
       while (t && t !== document.body) {
         if (t.getAttribute && t.getAttribute('data-chord')) { open(t.getAttribute('data-chord')); return; }
+        if (t.getAttribute && /(^|\s)abcjs-chord(\s|$)/.test(t.getAttribute('class') || '')) {
+          var sym = (t.textContent || '').replace(/\s+/g, '').replace(/♭/g, 'b').replace(/♯/g, '#');
+          if (parse(sym)) { open(sym); return; }
+        }
         t = t.parentNode;
       }
     });
