@@ -4316,29 +4316,29 @@ window.SONGBOOK = {
   {
    "id": "auld-lang-syne",
    "title": "Auld Lang Syne",
-   "composer": "Traditional Scottish",
+   "composer": "Traditional Scottish (words by Robert Burns)",
    "cat": "Singalongs",
    "kind": "song",
    "badges": [],
-   "note": "",
+   "note": "Matches page 10 of your book: the first four bars are the introduction, and the singing starts on the pickup into bar 5.",
    "featured": false,
    "levels": {
     "easy": {
-     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=78\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:F\n[V:1] C2 | \"F\"F3F F2 A2 | \"C7\"G3F G2 A2 | \"F\"F3F A2 c2 |\n[V:2] z2 | [F,,C,]8 | [C,G,]8 | [F,,C,]8 |\n[V:1] \"Bb\"d6 d2 | \"F\"c3A A2 F2 | \"C7\"G3F G2 A2 | \"Bb\"F3D \"C7\"D2 C2 |\n[V:2] [B,,F,]8 | [F,,C,]8 | [C,G,]8 | [B,,F,]4 [C,G,]4 |\n[V:1] \"F\"F6 d2 | c3A A2 F2 | \"C7\"G3F G2 d2 | \"F\"c3A A2 c2 |\n[V:2] [F,,C,]8 | [F,,C,]8 | [C,G,]8 | [F,,C,]8 |\n[V:1] \"Bb\"d6 d2 | \"F\"c3A A2 F2 | \"C7\"G3F G2 A2 | \"Bb\"F3D \"C7\"D2 C2 |\n[V:2] [B,,F,]8 | [F,,C,]8 | [C,G,]8 | [B,,F,]4 [C,G,]4 |\n[V:1] \"F\"F6 |]\n[V:2] [F,,C,]6 |]",
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=78\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:F\n[V:1] d2 | \"F\"c3A \"Dm\"A2 F2 | \"Gm/Bb\"G3F \"C\"G2 \"C#dim\"AG | \"Dm\"F3D \"C7\"D2 C2 |\n[V:2] z2 | [F,,C,]4 [D,A,]4 | [B,,G,]4 C,2 ^C,2 | [D,A,]4 [C,G,]4 |\n[V:1] \"F\"F6 C2 | F3E \"Dm\"F2 A2 | \"Gm/Bb\"G3F \"C\"G2 AG | \"Dm\"F3F \"F\"A2 c2 |\n[V:2] [F,,C,]8 | [F,,C,]4 [D,A,]4 | [B,,G,]4 [C,G,]4 | [D,A,]4 [F,,C,]4 |\n[V:1] \"Bb\"d6 \"G#dim\"d2 | \"F/A\"c3A \"Dm\"A2 F2 | \"Gm/Bb\"G3F \"C\"G2 \"C#dim\"A2 | \"Dm\"F3D \"C7\"D2 C2 |\n[V:2] [B,,F,]6 ^G,,2 | [A,,F,]4 [D,A,]4 | [B,,G,]4 C,2 ^C,2 | [D,A,]4 [C,G,]4 |\n[V:1] \"F\"F6 \"Bb\"d2 | \"F/A\"c3A \"Dm\"A2 F2 | \"Gm\"G3F \"C7\"G2 d2 | \"F/A\"c3A \"F7\"A2 c2 |\n[V:2] [F,,C,]6 B,,2 | [A,,F,]4 [D,A,]4 | [G,,D,]4 [C,G,]4 | [A,,F,]4 [F,,C,]4 |\n[V:1] \"Bb\"d6 \"G#dim\"d2 | \"F/A\"c3A \"Dm\"A2 F2 | \"Gm/Bb\"G3F \"C\"G2 \"C#dim\"AG | \"Dm\"F3D \"C7\"D2 C2 |\n[V:2] [B,,F,]6 ^G,,2 | [A,,F,]4 [D,A,]4 | [B,,G,]4 C,2 ^C,2 | [D,A,]4 [C,G,]4 |\n[V:1] \"F\"F6 |]\n[V:2] [F,,C,]6 |]",
      "key": "F",
-     "bars": 16,
+     "bars": 20,
      "bpm": 78
     },
     "inter": {
-     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=87\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:F\n[V:1] C2 | \"F\"[CF]3F [CF]2 [FA]2 | \"C7\"[EG]3F [EG]2 [EA]2 | \"F\"[CF]3F [FA]2 [Ac]2 |\n[V:2] z2 | [F,,C,A,]4 [F,,C,A,]4 | [C,,B,,E,]4 [C,,B,,E,]4 | [F,,C,A,]4 [F,,C,A,]4 |\n[V:1] \"Bb\"[Bd]6 [Bd]2 | \"F\"[Ac]3A [FA]2 [CF]2 | \"C7\"[EG]3F [EG]2 [EA]2 | \"Bb\"[DF]3D \"C7\"[B,D]2 C2 |\n[V:2] [B,,,F,,D,]4 [B,,,F,,D,]4 | [F,,C,A,]4 [F,,C,A,]4 | [C,,B,,E,]4 [C,,B,,E,]4 | [B,,,F,,D,]4 [C,,B,,E,]4 |\n[V:1] \"F\"[CF]6 [Ad]2 | [Ac]3A [FA]2 [CF]2 | \"C7\"[EG]3F [EG]2 [Bd]2 | \"F\"[Ac]3A [FA]2 [Ac]2 |\n[V:2] [F,,C,A,]4 [F,,C,A,]4 | [F,,C,A,]4 [F,,C,A,]4 | [C,,B,,E,]4 [C,,B,,E,]4 | [F,,C,A,]4 [F,,C,A,]4 |\n[V:1] \"Bb\"[Bd]6 [Bd]2 | \"F\"[Ac]3A [FA]2 [CF]2 | \"C7\"[EG]3F [EG]2 [EA]2 | \"Bb\"[DF]3D \"C7\"[B,D]2 C2 |\n[V:2] [B,,,F,,D,]4 [B,,,F,,D,]4 | [F,,C,A,]4 [F,,C,A,]4 | [C,,B,,E,]4 [C,,B,,E,]4 | [B,,,F,,D,]4 [C,,B,,E,]4 |\n[V:1] \"F\"[CF]6 |]\n[V:2] [F,,C,F,]6 |]",
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=87\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:F\n[V:1] d2 | \"F\"[Ac]3A \"Dm\"[FA]2 [DF]2 | \"Gm/Bb\"[DG]3F \"C\"[EG]2 \"C#dim\"AG | \"Dm\"[DF]3D \"C7\"[B,D]2 C2 |\n[V:2] z2 | [F,,C,A,]4 [D,,A,,F,]4 | [B,,,D,,G,,]4 [C,,G,,E,]2 [^C,,E,,G,,^C,]2 | [D,,A,,F,]4 [C,,B,,E,]4 |\n[V:1] \"F\"[CF]6 [A,C]2 | [CF]3E \"Dm\"[DF]2 [FA]2 | \"Gm/Bb\"[DG]3F \"C\"[EG]2 AG | \"Dm\"[DF]3F \"F\"[FA]2 [Ac]2 |\n[V:2] [F,,C,]4 [F,,C,]4 | [F,,C,A,]4 [D,,A,,F,]4 | [B,,,D,,G,,]4 [C,,G,,E,]4 | [D,,A,,F,]4 [F,,C,A,]4 |\n[V:1] \"Bb\"[Bd]6 \"G#dim\"[=Bd]2 | \"F/A\"[Ac]3A \"Dm\"[FA]2 [DF]2 | \"Gm/Bb\"[DG]3F \"C\"[EG]2 \"C#dim\"[EA]2 | \"Dm\"[DF]3D \"C7\"[B,D]2 C2 |\n[V:2] [B,,,F,,D,]4 [B,,,F,,D,]2 [^G,,=B,,D,^G,]2 | [A,,C,F,]4 [D,,A,,F,]4 | [B,,,D,,G,,]4 [C,,G,,E,]2 [^C,,E,,G,,^C,]2 | [D,,A,,F,]4 [C,,B,,E,]4 |\n[V:1] \"F\"[CF]6 \"Bb\"[Bd]2 | \"F/A\"[Ac]3A \"Dm\"[FA]2 [DF]2 | \"Gm\"[DG]3F \"C7\"[EG]2 [Bd]2 | \"F/A\"[Ac]3A \"F7\"[FA]2 [Ac]2 |\n[V:2] [F,,C,A,]4 [F,,C,A,]2 [B,,,F,,D,]2 | [A,,C,F,]4 [D,,A,,F,]4 | [G,,D,B,]4 [C,,B,,E,]4 | [A,,C,F,]4 [F,,_E,A,]4 |\n[V:1] \"Bb\"[Bd]6 \"G#dim\"[=Bd]2 | \"F/A\"[Ac]3A \"Dm\"[FA]2 [DF]2 | \"Gm/Bb\"[DG]3F \"C\"[EG]2 \"C#dim\"AG | \"Dm\"[DF]3D \"C7\"[B,D]2 C2 |\n[V:2] [B,,,F,,D,]4 [B,,,F,,D,]2 [^G,,=B,,D,^G,]2 | [A,,C,F,]4 [D,,A,,F,]4 | [B,,,D,,G,,]4 [C,,G,,E,]2 [^C,,E,,G,,^C,]2 | [D,,A,,F,]4 [C,,B,,E,]4 |\n[V:1] \"F\"[CF]6 |]\n[V:2] [F,,C,F,]6 |]",
      "key": "F",
-     "bars": 16,
+     "bars": 20,
      "bpm": 87
     },
     "adv": {
-     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=92\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:F\n[V:1] C2 | \"F\"[CF]3F [CF]2 [FA]2 | \"C7\"[EG]3F [EG]2 [EA]2 | \"F\"[CF]3F [FA]2 [Ac]2 |\n[V:2] z2 | [F,,,F,,C,A,]4 [F,,,F,,C,A,]4 | [C,,B,,E,G,]4 [C,,B,,E,G,]4 | [F,,,F,,C,A,]4 [F,,,F,,C,A,]4 |\n[V:1] \"Bb\"[FBd]6 [Bd]2 | \"F\"[Ac]3A [FA]2 [CF]2 | \"C7\"[EG]3F [EG]2 [EA]2 | \"Bb\"[DF]3D \"C7\"[B,D]2 C2 |\n[V:2] [B,,,F,,D,G,]4 [B,,,F,,D,G,]4 | [F,,,F,,C,A,]4 [F,,,F,,C,A,]4 | [C,,B,,E,G,]4 [C,,B,,E,G,]4 | [B,,,F,,D,G,]4 [C,,B,,E,G,]4 |\n[V:1] \"F\"[A,CF]6 [Ad]2 | [Ac]3A [FA]2 [CF]2 | \"C7\"[EG]3F [EG]2 [Bd]2 | \"F\"[Ac]3A [FA]2 [Ac]2 |\n[V:2] [F,,,F,,C,]4 [F,,,F,,C,]4 | [F,,,F,,C,A,]4 [F,,,F,,C,A,]4 | [C,,B,,E,G,]4 [C,,B,,E,G,]4 | [F,,,F,,C,A,D]4 [F,,,F,,C,A,D]4 |\n[V:1] \"Bb\"[FBd]6 [Bd]2 | \"F\"[Ac]3A [FA]2 [CF]2 | \"C7\"[EG]3F [EG]2 [EA]2 | \"Bb\"[DF]3D \"C7\"[B,D]2 C2 |\n[V:2] [B,,,F,,D,G,]4 [B,,,F,,D,G,]4 | [F,,,F,,C,A,]4 [F,,,F,,C,A,]4 | [C,,B,,E,G,]4 [C,,B,,E,G,]4 | [B,,,F,,D,G,]4 [C,,B,,E,G,]4 |\n[V:1] \"F\"[A,CF]6 |]\n[V:2] [F,,C,F,]6 |]",
+     "abc": "X:1\nM:4/4\nL:1/8\nQ:1/4=92\n%%staves {1 2}\nV:1 clef=treble\nV:2 clef=bass\nK:F\n[V:1] d2 | \"F\"[Ac]3A \"Dm\"[FA]2 [DF]2 | \"Gm/Bb\"[DG]3F \"C\"[EG]2 \"C#dim\"AG | \"Dm\"[DF]3D \"C7\"[B,D]2 C2 |\n[V:2] z2 | [F,,,F,,C,A,]4 [D,,A,,C,F,]4 | [B,,,D,,G,,B,,]4 [C,,G,,E,A,]2 [^C,,E,,G,,^C,]2 | [D,,A,,C,F,]4 [C,,B,,E,G,]4 |\n[V:1] \"F\"[A,CF]6 [A,C]2 | [CF]3E \"Dm\"[DF]2 [FA]2 | \"Gm/Bb\"[DG]3F \"C\"[EG]2 AG | \"Dm\"[DF]3F \"F\"[FA]2 [Ac]2 |\n[V:2] [F,,,F,,C,]4 [F,,,F,,C,]4 | [F,,,F,,C,A,]4 [D,,A,,C,F,]4 | [B,,,D,,G,,B,,]4 [C,,G,,E,A,]4 | [D,,A,,C,F,]4 [F,,,F,,C,A,]4 |\n[V:1] \"Bb\"[FBd]6 \"G#dim\"[=Bd]2 | \"F/A\"[Ac]3A \"Dm\"[FA]2 [DF]2 | \"Gm/Bb\"[DG]3F \"C\"[EG]2 \"C#dim\"[EA]2 | \"Dm\"[DF]3D \"C7\"[B,D]2 C2 |\n[V:2] [B,,,F,,D,G,]4 [B,,,F,,D,G,]2 [^G,,,^G,,=B,,D,^G,]2 | [A,,,A,,C,F,A,]4 [D,,A,,C,F,]4 | [B,,,D,,G,,B,,]4 [C,,G,,E,A,]2 [^C,,E,,G,,^C,]2 | [D,,A,,C,F,]4 [C,,B,,E,G,]4 |\n[V:1] \"F\"[A,CF]6 \"Bb\"[Bd]2 | \"F/A\"[Ac]3A \"Dm\"[FA]2 [DF]2 | \"Gm\"[DG]3F \"C7\"[EG]2 [Bd]2 | \"F/A\"[Ac]3A \"F7\"[FA]2 [Ac]2 |\n[V:2] [F,,,F,,C,]4 [F,,,F,,C,]2 [B,,,F,,D,G,]2 | [A,,,A,,C,F,A,]4 [D,,A,,C,F,]4 | [G,,,G,,D,F,B,]4 [C,,B,,E,G,]4 | [A,,,A,,C,F,A,]4 [F,,,F,,_E,A,C]4 |\n[V:1] \"Bb\"[FBd]6 \"G#dim\"[=Bd]2 | \"F/A\"[Ac]3A \"Dm\"[FA]2 [DF]2 | \"Gm/Bb\"[DG]3F \"C\"[EG]2 \"C#dim\"AG | \"Dm\"[DF]3D \"C7\"[B,D]2 C2 |\n[V:2] [B,,,F,,D,G,]4 [B,,,F,,D,G,]2 [^G,,,^G,,=B,,D,^G,]2 | [A,,,A,,C,F,A,]4 [D,,A,,C,F,]4 | [B,,,D,,G,,B,,]4 [C,,G,,E,A,]2 [^C,,E,,G,,^C,]2 | [D,,A,,C,F,]4 [C,,B,,E,G,]4 |\n[V:1] \"F\"[A,CF]6 |]\n[V:2] [F,,C,F,]6 |]",
      "key": "F",
-     "bars": 16,
+     "bars": 20,
      "bpm": 92
     }
    },

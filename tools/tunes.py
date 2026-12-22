@@ -199,7 +199,13 @@ tune('railroad', "I've Been Working on the Railroad", 'Traditional American', 'S
 tune('coming-round-the-mountain', "She'll Be Coming 'Round the Mountain", 'Traditional American', 'Singalongs', '4/4', 'C',
      'GA | cc cc AG EG | c6 cd | ee ee gg ge | d6 gf | ee ee d c3 | cc cc f f3 | ee ee dd dd | c6 |]',
      'C|C|C|G7|C|F|C G7|C', 'lively', 100, easy=dict(key='F', oct=-1), inter=dict(key='G', oct=-1), adv=dict(key='G', oct=-1))
-tune('auld-lang-syne', 'Auld Lang Syne', 'Traditional Scottish', 'Singalongs', '4/4', 'F',
-     'C2 | F3F F2 A2 | G3F G2 A2 | F3F A2 c2 | d6 d2 | c3A A2 F2 | G3F G2 A2 | F3D D2 C2 | F6 d2 | '
-     'c3A A2 F2 | G3F G2 d2 | c3A A2 c2 | d6 d2 | c3A A2 F2 | G3F G2 A2 | F3D D2 C2 | F6 |]',
-     'F|C7|F|Bb|F|C7|Bb C7|F|F|C7|F|Bb|F|C7|Bb C7|F', 'ballad', 92)
+# Melody, bar layout and chord symbols follow Danny's own printed book (page 10, key of F, his photos of December 2026):
+# a four-bar introduction, then verse and chorus.  The tune and Burns's words are public domain.
+tune('auld-lang-syne', 'Auld Lang Syne', 'Traditional Scottish (words by Robert Burns)', 'Singalongs', '4/4', 'F',
+     'd2 | c3A A2 F2 | G3F G2 AG | F3D D2 C2 | F6 C2 | '
+     'F3E F2 A2 | G3F G2 AG | F3F A2 c2 | d6 d2 | c3A A2 F2 | G3F G2 A2 | F3D D2 C2 | F6 d2 | '
+     'c3A A2 F2 | G3F G2 d2 | c3A A2 c2 | d6 d2 | c3A A2 F2 | G3F G2 AG | F3D D2 C2 | F6 |]',
+     'F Dm|Gm/Bb . C C#dim|Dm C7|F|'
+     'F Dm|Gm/Bb C|Dm F|Bb . . G#dim|F/A Dm|Gm/Bb . C C#dim|Dm C7|F . . Bb|'
+     'F/A Dm|Gm C7|F/A F7|Bb . . G#dim|F/A Dm|Gm/Bb . C C#dim|Dm C7|F', 'ballad', 92,
+     note="Matches page 10 of your book: the first four bars are the introduction, and the singing starts on the pickup into bar 5.")
